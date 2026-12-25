@@ -1,36 +1,138 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Leadpages para Clínicas
 
-## Getting Started
+Serviço de criação e landing pages para clínicas (estética, odontologia, ótica), cobrando pelo desenvolvimento inicial + suporte mensal.
 
-First, run the development server:
+## Objetivo
 
-```bash
+Converter visitante → WhatsApp/ligação/formulário rapidamente. Template reutilizável por subnicho com regras de conversão, QA via workflows Emil e deploy gratuito no Render.
+
+## Stack
+
+- **Next.js 16.5.3** (App Router, TypeScript)
+- **Tailwind CSS** v4
+- **shadcn/ui** (componentes base)
+- **Render** (Static Site - gratuito, CDN global, sem "sleep")
+- **Vercel** (alternativa se necessário: Edge Functions/SSR)
+- **GA4** (eventos: click_whatsapp, click_tel, form_submit)
+
+## Pacotes Oferecidos
+
+| Pacote | Criação (one-time) | Suporte (mensal) |
+|---|---|---|
+| **Essencial** | 1 landing, oferta, WhatsApp/form/mapa, tracking básico, 1 revisão | Hospedagem/manutenção, correções, troca de textos/fotos/horários, 1 otimização/mês |
+| **Conversão** | Essencial + copy por subnicho + prova/antes-depois + mensagens WhatsApp + QA mobile + 2 revisões | Incluso |
+| **Crescimento** | Conversão + estrutura para campanhas (seções/variantes de CTA) + handoff/analytics | Incluso |
+
+## O que NÃO está incluso
+
+- Novas páginas complexas
+- Automações/CRM avançado
+- Redesign completo
+- Gestão de tráfego pago
+
+## Workflows Emil (QA)
+
+- **Criação:** `Build Something New` → `prototype` → `animate` → `break-ui` → `review-animations` → `learn-taste`
+- **Mobile:** `Build for Mobile` → `pick-ui-library` → `gestures` → `mobile-native` → `animation-performance`
+- **Pré-lançamento:** `Polish Your Product` → `break-ui` → `fix-layout-shift` → `mobile-native` → `review-animations` → `emil-design-eng`
+- **Suporte:** `Fix an Existing App` → `remove-animations` → `improve-animations` → `find-animation-opportunities` → `animation-performance`
+
+## Deploy
+
+### Render Static Site (recomendado)
+
+1. Conectar repositório GitHub ao Render
+2. Novo Static Site
+3. Framework: Vite/Next.js (auto-detect)
+4. Deploy automático a cada push
+5. HTTPS gratuito (Let's Encrypt)
+5. Domínio personalizado (Render inclui 2 domínios no plano Hobby)
+
+### Vercel (alternativa)
+
+1. Importar repositório
+2. Framework: Next.js
+3. Hobby plan gratuito
+4. Atenção: instância free "dorme" após 15 min sem tráfego (ruim para CTA WhatsApp)
+
+## Onboarding do Cliente
+
+### Coletar (primeira reunião)
+
+- Logotipo (PNG/SVG transparente)
+- Fotos da clínica/equipe (autorizadas)
+- 3-4 serviços-âncora + preços "a partir de"
+- Endereço + CEP + horário
+- WhatsApp (DDD)
+- Avaliações Google atuais ou autorização para buscar
+- Convênios (se houver)
+- Referências de páginas que gostam
+
+### Entregas Iniciais
+
+- Landing page publicada (URL provisória ou domínio do cliente)
+- Acesso ao GA4 (configuração inicial)
+- Credenciais WhatsApp Business (se houver)
+- Checklist de conteúdo preenchido
+
+### Primeiros 30 dias de Suporte
+
+- Correção de textos/imagens solicitadas
+- 1 otimização de CTA/headline (A/B com aprovação)
+- Monitoramento de eventos de tracking
+- Relatório mensal (cliques WhatsApp, visitas, origem)
+
+## Pronto (Done Criteria)
+
+- [ ] Landing publicada e acessível no domínio/cliente
+- [ ] CTA WhatsApp funcional (mensagem abre)
+- [ ] Click-to-call funcional
+- [ ] Mapa exibe localização correta
+- [ ] Tracking: clique WhatsApp/evento enviado ao GA4
+- [ ] Mobile: testado em iPhone + Android
+- [ ] Performance: LCP < 2.5s, CLS < 0.1 (PageSpeed Insights)
+- [ ] Acessibilidade básica (contraste 4.5:1, labels, foco)
+- [ ] Copy e serviços preenchidos conforme onboarding
+- [ ] Cliente aprovou a versão final
+
+## Rodar Localmente
+
+```powershell
+# 1. Instalar dependências
+npm install
+
+# 2. Rodar dev server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# 3. Acessar:
+#   http://localhost:3000/clinic-estetica
+#   http://localhost:3000/clinica-odontologia
+#   http://localhost:3000/clinica-otica
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Estrutura do Projeto
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+leadpages-clinicas/
+├─ src/
+│  ├─ app/                     # App Router do Next.js
+│  │  ├─ clinic-estetica/      # Página estética
+│  │  ├─ clinica-odontologia/  # Página odontologia
+│  │  └─ clinica-otica/        # Página ótica
+│  ├─ components/              # Componentes reutilizáveis
+│  │  ├─ hero.tsx              # Seção hero + CTA
+│  │  ├─ servicos.tsx          # Lista de serviços-âncora
+│  │  ├─ depoimentos.tsx       # Depoimentos de pacientes
+│  │  ├─ faq.tsx               # Perguntas frequentes
+│  │  ├─ cta-contato.tsx       # CTA final (WhatsApp/telefone/mapa)
+│  │  └─ footer-lgpd.tsx       # Rodapé LGPD
+│  └─ lib/                     # Utilitários (analytics, whatsapp)
+├─ package.json
+├─ tailwind.config.ts
+├─ next.config.mjs
+└─ tsconfig.json
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Licença
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Proprietário - para uso interno do serviço Leadpages Clínicas.
