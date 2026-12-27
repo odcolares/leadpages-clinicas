@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 interface FooterLGPDProps {
   nomeClinica: string;
   cnpj?: string;
@@ -53,7 +55,7 @@ export function FooterLGPD({ nomeClinica, cnpj }: FooterLGPDProps) {
               marginBottom: "8px",
               fontSize: "14px"
             }}>
-              <a 
+              <Link 
                 href="/" 
                 style={{ 
                   color: "#666",
@@ -62,7 +64,7 @@ export function FooterLGPD({ nomeClinica, cnpj }: FooterLGPDProps) {
                 }}
                 >
                 Home
-                </a>
+                </Link>
             </li>
             <li style={{ 
               marginBottom: "8px",

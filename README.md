@@ -30,6 +30,22 @@ Converter visitante → WhatsApp/ligação/formulário rapidamente. Template reu
 - Redesign completo
 - Gestão de tráfego pago
 
+## Identidade visual real de cada cliente
+
+Antes de montar qualquer demo nova, coletar logo, fotos, bio e paleta do perfil público:
+
+```powershell
+# No PowerShell, mantenha as aspas: @ é caractere de splatting
+npm run identidade -- "@semprebellaam"
+```
+
+O script baixa os assets para `public/images/<slug>/` (URLs do CDN expiram), mede as cores
+dominantes em OKLCH e gera `identidade.json` + `identidade.tokens.css` em
+`src/app/clientes/<slug>/`. Processo completo, revisão humana e checklist de QA:
+[docs/PADRAO-IDENTIDADE-CLIENTE.md](docs/PADRAO-IDENTIDADE-CLIENTE.md).
+Caso de referência: `src/app/clientes/sempre-bella-centro-de-beleza/DESIGN.md`.
+Comando de demanda recorrente (global): `/demo-cliente-identidade-real @handle` — "Demo de Cliente com Identidade Real".
+
 ## Workflows Emil (QA)
 
 - **Criação:** `Build Something New` → `prototype` → `animate` → `break-ui` → `review-animations` → `learn-taste`
@@ -108,6 +124,7 @@ npm run dev
 #   http://localhost:3000/clinic-estetica
 #   http://localhost:3000/clinica-odontologia
 #   http://localhost:3000/clinica-otica
+#   http://localhost:3000/clientes/sempre-bella-centro-de-beleza  (demo com identidade real)
 ```
 
 ## Estrutura do Projeto

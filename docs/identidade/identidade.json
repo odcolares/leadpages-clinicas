@@ -1,0 +1,531 @@
+{
+  "coletadoEm": "2026-12-26T21:38:31.316753+00:00",
+  "fonte": "https://www.instagram.com/suahoraunhamanaus/?hl=pt-br",
+  "perfil": {
+    "handle": "suahoraunhamanaus",
+    "nomeExibicao": "Sua Hora Unha Manaus",
+    "url": "https://www.instagram.com/suahoraunhamanaus",
+    "bio": "📍Bem-vindos à SUA HORA UNHA MANAUS\n@suahoraunhafranquias\n⏰Unhas & ESCOVA SEM HORA MARCADA\n🧼Kit descartável – esterilização em autoclave",
+    "metricas": {
+      "seguidores": "1,296",
+      "seguindo": "14",
+      "posts": "285"
+    }
+  },
+  "caminhoAssets": "public/images/suahoraunhamanaus",
+  "assets": [
+    {
+      "arquivo": "public/images/suahoraunhamanaus/logo.jpg",
+      "tipo": "logo"
+    },
+    {
+      "arquivo": "public/images/suahoraunhamanaus/post-01.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/suahoraunhamanaus/post-02.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/suahoraunhamanaus/post-03.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/suahoraunhamanaus/post-04.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/suahoraunhamanaus/post-05.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/suahoraunhamanaus/post-06.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/suahoraunhamanaus/post-07.jpg",
+      "tipo": "post"
+    }
+  ],
+  "logo": {
+    "arquivo": "logo.jpg",
+    "largura": 150,
+    "altura": 150
+  },
+  "posts": [
+    {
+      "alt": "Photo by Sua Hora Unha Manaus on June 03, 2026.",
+      "largura": 512,
+      "altura": 640,
+      "autor": "Sua Hora Unha Manaus",
+      "proprio": true,
+      "arquivo": "post-01.jpg"
+    },
+    {
+      "alt": "Video by Sua Hora Unha Manaus on December 26, 2026. Pode ser uma imagem de texto.",
+      "largura": 356,
+      "altura": 640,
+      "autor": "Sua Hora Unha Manaus",
+      "proprio": true,
+      "arquivo": "post-02.jpg"
+    },
+    {
+      "alt": "Video by Sua Hora Unha Manaus on December 25, 2026. Pode ser uma imagem de uma ou mais pessoas, tranças, cabelo loiro, cabelos longos e texto.",
+      "largura": 360,
+      "altura": 640,
+      "autor": "Sua Hora Unha Manaus",
+      "proprio": true,
+      "arquivo": "post-03.jpg"
+    },
+    {
+      "alt": "Photo by Sua Hora Unha Manaus on December 24, 2026. Pode ser uma imagem de texto.",
+      "largura": 512,
+      "altura": 640,
+      "autor": "Sua Hora Unha Manaus",
+      "proprio": true,
+      "arquivo": "post-04.jpg"
+    },
+    {
+      "alt": "Photo by Sua Hora Unha Manaus on December 24, 2026. Pode ser uma imagem de pôster e texto.",
+      "largura": 512,
+      "altura": 640,
+      "autor": "Sua Hora Unha Manaus",
+      "proprio": true,
+      "arquivo": "post-05.jpg"
+    },
+    {
+      "alt": "Photo by Sua Hora Unha Manaus on December 23, 2026. Pode ser uma imagem de champanhe, vodca, camisa, bolo e texto.",
+      "largura": 558,
+      "altura": 640,
+      "autor": "Sua Hora Unha Manaus",
+      "proprio": true,
+      "arquivo": "post-06.jpg"
+    },
+    {
+      "alt": "Video by Sua Hora Unha Manaus on December 21, 2026. Pode ser uma imagem de uma ou mais pessoas, cabelo loiro e texto.",
+      "largura": 360,
+      "altura": 640,
+      "autor": "Sua Hora Unha Manaus",
+      "proprio": true,
+      "arquivo": "post-07.jpg"
+    }
+  ],
+  "paletaLogo": [
+    {
+      "hex": "#000000",
+      "area": 0.9302,
+      "oklch": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "css": "oklch(0.0000 0.0000 0.0)"
+    },
+    {
+      "hex": "#767676",
+      "area": 0.0139,
+      "oklch": [
+        0.5658,
+        0.0,
+        89.9
+      ],
+      "css": "oklch(0.5658 0.0000 89.9)"
+    },
+    {
+      "hex": "#191919",
+      "area": 0.013,
+      "oklch": [
+        0.2134,
+        0.0,
+        89.9
+      ],
+      "css": "oklch(0.2134 0.0000 89.9)"
+    },
+    {
+      "hex": "#bfbfbf",
+      "area": 0.012,
+      "oklch": [
+        0.8047,
+        0.0,
+        89.9
+      ],
+      "css": "oklch(0.8047 0.0000 89.9)"
+    },
+    {
+      "hex": "#f9f9f9",
+      "area": 0.0309,
+      "oklch": [
+        0.9821,
+        0.0,
+        89.9
+      ],
+      "css": "oklch(0.9821 0.0000 89.9)"
+    }
+  ],
+  "paletaPosts": [
+    [
+      {
+        "hex": "#feffff",
+        "area": 0.3915,
+        "oklch": [
+          0.9992,
+          0.0011,
+          197.1
+        ],
+        "css": "oklch(0.9992 0.0011 197.1)"
+      },
+      {
+        "hex": "#6c6b6f",
+        "area": 0.1343,
+        "oklch": [
+          0.53,
+          0.0063,
+          297.6
+        ],
+        "css": "oklch(0.5300 0.0063 297.6)"
+      },
+      {
+        "hex": "#e0eff0",
+        "area": 0.1795,
+        "oklch": [
+          0.9413,
+          0.016,
+          201.7
+        ],
+        "css": "oklch(0.9413 0.0160 201.7)"
+      },
+      {
+        "hex": "#292a2e",
+        "area": 0.0995,
+        "oklch": [
+          0.2856,
+          0.0074,
+          274.7
+        ],
+        "css": "oklch(0.2856 0.0074 274.7)"
+      },
+      {
+        "hex": "#7f838b",
+        "area": 0.0784,
+        "oklch": [
+          0.6092,
+          0.013,
+          264.5
+        ],
+        "css": "oklch(0.6092 0.0130 264.5)"
+      },
+      {
+        "hex": "#a5c1c8",
+        "area": 0.0586,
+        "oklch": [
+          0.7923,
+          0.0319,
+          214.5
+        ],
+        "css": "oklch(0.7923 0.0319 214.5)"
+      },
+      {
+        "hex": "#979ba4",
+        "area": 0.0582,
+        "oklch": [
+          0.6891,
+          0.0139,
+          266.7
+        ],
+        "css": "oklch(0.6891 0.0139 266.7)"
+      }
+    ],
+    [
+      {
+        "hex": "#020101",
+        "area": 0.9757,
+        "oklch": [
+          0.0725,
+          0.0066,
+          18.8
+        ],
+        "css": "oklch(0.0725 0.0066 18.8)"
+      },
+      {
+        "hex": "#181310",
+        "area": 0.0243,
+        "oklch": [
+          0.1918,
+          0.0102,
+          52.8
+        ],
+        "css": "oklch(0.1918 0.0102 52.8)"
+      }
+    ],
+    [
+      {
+        "hex": "#c2c1b0",
+        "area": 0.1169,
+        "oklch": [
+          0.807,
+          0.0234,
+          104.2
+        ],
+        "css": "oklch(0.8070 0.0234 104.2)"
+      },
+      {
+        "hex": "#6d5d45",
+        "area": 0.1118,
+        "oklch": [
+          0.4874,
+          0.0416,
+          77.6
+        ],
+        "css": "oklch(0.4874 0.0416 77.6)"
+      },
+      {
+        "hex": "#151621",
+        "area": 0.1922,
+        "oklch": [
+          0.2046,
+          0.0219,
+          280.2
+        ],
+        "css": "oklch(0.2046 0.0219 280.2)"
+      },
+      {
+        "hex": "#4f402d",
+        "area": 0.2671,
+        "oklch": [
+          0.382,
+          0.0366,
+          73.0
+        ],
+        "css": "oklch(0.3820 0.0366 73.0)"
+      },
+      {
+        "hex": "#d7d5c1",
+        "area": 0.0798,
+        "oklch": [
+          0.8692,
+          0.027,
+          102.3
+        ],
+        "css": "oklch(0.8692 0.0270 102.3)"
+      },
+      {
+        "hex": "#242a3d",
+        "area": 0.0641,
+        "oklch": [
+          0.2882,
+          0.036,
+          270.5
+        ],
+        "css": "oklch(0.2882 0.0360 270.5)"
+      },
+      {
+        "hex": "#ebeada",
+        "area": 0.0583,
+        "oklch": [
+          0.9335,
+          0.0213,
+          103.9
+        ],
+        "css": "oklch(0.9335 0.0213 103.9)"
+      },
+      {
+        "hex": "#b76a54",
+        "area": 0.0552,
+        "oklch": [
+          0.6053,
+          0.1044,
+          36.8
+        ],
+        "css": "oklch(0.6053 0.1044 36.8)"
+      }
+    ]
+  ],
+  "paletaCombinada": [
+    {
+      "hex": "#010101",
+      "area": 0.4765,
+      "oklch": [
+        0.0672,
+        0.0,
+        89.9
+      ],
+      "css": "oklch(0.0672 0.0000 89.9)"
+    },
+    {
+      "hex": "#feffff",
+      "area": 0.1056,
+      "oklch": [
+        0.9992,
+        0.0011,
+        197.1
+      ],
+      "css": "oklch(0.9992 0.0011 197.1)"
+    },
+    {
+      "hex": "#4f402d",
+      "area": 0.0668,
+      "oklch": [
+        0.382,
+        0.0366,
+        73.0
+      ],
+      "css": "oklch(0.3820 0.0366 73.0)"
+    },
+    {
+      "hex": "#e3eeeb",
+      "area": 0.0594,
+      "oklch": [
+        0.94,
+        0.0123,
+        178.0
+      ],
+      "css": "oklch(0.9400 0.0123 178.0)"
+    },
+    {
+      "hex": "#15161f",
+      "area": 0.0574,
+      "oklch": [
+        0.2034,
+        0.018,
+        279.7
+      ],
+      "css": "oklch(0.2034 0.0180 279.7)"
+    },
+    {
+      "hex": "#272a34",
+      "area": 0.0409,
+      "oklch": [
+        0.2863,
+        0.0188,
+        272.0
+      ],
+      "css": "oklch(0.2863 0.0188 272.0)"
+    },
+    {
+      "hex": "#6d6c70",
+      "area": 0.037,
+      "oklch": [
+        0.5335,
+        0.0063,
+        297.6
+      ],
+      "css": "oklch(0.5335 0.0063 297.6)"
+    },
+    {
+      "hex": "#c2c1b1",
+      "area": 0.0322,
+      "oklch": [
+        0.8073,
+        0.022,
+        104.0
+      ],
+      "css": "oklch(0.8073 0.0220 104.0)"
+    },
+    {
+      "hex": "#6d5d45",
+      "area": 0.0279,
+      "oklch": [
+        0.4874,
+        0.0416,
+        77.6
+      ],
+      "css": "oklch(0.4874 0.0416 77.6)"
+    },
+    {
+      "hex": "#d7d5c1",
+      "area": 0.0199,
+      "oklch": [
+        0.8692,
+        0.027,
+        102.3
+      ],
+      "css": "oklch(0.8692 0.0270 102.3)"
+    },
+    {
+      "hex": "#7f838b",
+      "area": 0.0196,
+      "oklch": [
+        0.6092,
+        0.013,
+        264.5
+      ],
+      "css": "oklch(0.6092 0.0130 264.5)"
+    },
+    {
+      "hex": "#a5c1c8",
+      "area": 0.0146,
+      "oklch": [
+        0.7923,
+        0.0319,
+        214.5
+      ],
+      "css": "oklch(0.7923 0.0319 214.5)"
+    },
+    {
+      "hex": "#979ba4",
+      "area": 0.0146,
+      "oklch": [
+        0.6891,
+        0.0139,
+        266.7
+      ],
+      "css": "oklch(0.6891 0.0139 266.7)"
+    },
+    {
+      "hex": "#b76a54",
+      "area": 0.0138,
+      "oklch": [
+        0.6053,
+        0.1044,
+        36.8
+      ],
+      "css": "oklch(0.6053 0.1044 36.8)"
+    }
+  ],
+  "tokens": {
+    "--marca-primaria": {
+      "css": "oklch(0.0672 0.0000 89.9)",
+      "hex": "#010101",
+      "origem": "cor dominante cromática"
+    },
+    "--marca-profunda": {
+      "css": "oklch(0.2034 0.0180 279.7)",
+      "hex": "#15161f",
+      "origem": "cor escura medida ou derivada"
+    },
+    "--marca-fundo": {
+      "css": "oklch(0.9992 0.0011 197.1)",
+      "hex": "#feffff",
+      "origem": "cor clara dominante"
+    },
+    "--marca-acento": {
+      "css": "oklch(0.6053 0.1044 36.8)",
+      "hex": "#b76a54",
+      "origem": "segundo tom cromático"
+    },
+    "--marca-acento-suave": {
+      "css": "oklch(0.9992 0.0011 197.1)",
+      "hex": "#feffff",
+      "origem": "tom claro cromático"
+    },
+    "--marca-texto": {
+      "css": "oklch(0.2700 0.0000 89.9)",
+      "hex": "",
+      "origem": "neutro derivado do matiz da marca"
+    },
+    "--marca-borda": {
+      "css": "oklch(0.8700 0.0061 197.1)",
+      "hex": "",
+      "origem": "neutro derivado do matiz do fundo"
+    },
+    "--marca-whatsapp": {
+      "css": "oklch(0.5192 0.113 160.3)",
+      "hex": "",
+      "origem": "verde de conversão (constante, não vem da marca)"
+    }
+  },
+  "avisos": [
+    "Contraste --marca-acento sobre fundo = 4.03:1 (< 4,5:1); use apenas em decoração ou escureça o tom antes de aplicar em texto."
+  ],
+  "nota": "Dados públicos para revisão humana. Não inventar preços, depoimentos nem serviços."
+}
