@@ -51,5 +51,11 @@ __pycache__/
 # planilhas/exportações locais
 *.xlsx
 
+# CSVs do google-maps-scraper-kit (fonte local, só em data/leads/)
+/*.csv
+
+# planos de design temporários
+/.tmp/
+
 # artefatos de shell
 out.txt
