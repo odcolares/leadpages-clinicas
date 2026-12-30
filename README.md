@@ -115,13 +115,20 @@ Regras:
 - Usar telefone/WhatsApp/endereço/nota/avaliações conforme o CSV.
 - Instagram é a chave para coletar identidade visual (se ausente, confirmar antes de seguir).
 
-## Pacotes Oferecidos
+## Pacote Oferecido (único)
 
-| Pacote | Criação (one-time) | Suporte (mensal) |
-|---|---|---|
-| **Essencial** | 1 landing, oferta, WhatsApp/form/mapa, tracking básico, 1 revisão | Hospedagem/manutenção, correções, troca de textos/fotos/horários, 1 otimização/mês |
-| **Conversão** | Essencial + copy por subnicho + prova/antes-depois + mensagens WhatsApp + QA mobile + 2 revisões | Incluso |
-| **Crescimento** | Conversão + estrutura para campanhas (seções/variantes de CTA) + handoff/analytics | Incluso |
+| Item | Definição |
+|---|---|
+| **Setup (uma vez)** | **R$ 1.000** (R$ 800 promocional para os primeiros clientes) |
+| **Mensalidade** | **R$ 100/mês** |
+| **Inclui** | Planejamento, criação, desenvolvimento, publicação, **1 domínio por cliente** (`.com.br` ou `.com`), hospedagem, SSL, backups e suporte contínuo |
+| **Suporte** | Até 3 alterações simples/mês (fotos, textos, preços dos serviços, horários, WhatsApp, links); resposta ≤ 24h úteis; execução ≤ 72h úteis; seg–sex 9h–18h |
+| **Não inclui** | Novas páginas/seções, layout novo, blog, CRM, automações, tráfego pago, criação de fotos/vídeos, agendamento/pagamento online |
+| **Excedente** | R$ 30 por alteração simples avulsa ou R$ 150/h para desenvolvimento |
+| **Fidelidade** | Mínimo de 6 meses; domínio transferido ao cliente no cancelamento |
+| **Pagamento** | Setup via Pix/cartão em até 3x; mensalidade recorrente |
+
+Detalhamento completo (domínio, renovação, regras de suporte, margem e hospedagem): [`docs/PACOTES-E-PRECOS.md`](docs/PACOTES-E-PRECOS.md).
 
 ## O que NÃO está incluso
 
