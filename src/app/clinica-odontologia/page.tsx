@@ -1,4 +1,4 @@
-import { Hero } from "@/components/hero";
+﻿import { Hero } from "@/components/hero";
 import { Servicos } from "@/components/servicos";
 import { Depoimentos } from "@/components/depoimentos";
 import { Faq } from "@/components/faq";
@@ -12,7 +12,7 @@ export const metadata = {
 
 export default function ClinicOdontologiaPage() {
   return (
-    <main className="min-h-screen">
+    <main className="min-h-svh">
       {/* Hero Section */}
       <Hero
         title="Sonhe em sorrir? Agende uma avaliacao de sorriso"
@@ -99,6 +99,8 @@ export default function ClinicOdontologiaPage() {
       <FooterLGPD
         nomeClinica="Clínica Sorriso Saudável"
         cnpj="98.765.432/0001-11"
+        telefone="(11) 3322-1199"
+        whatsappNumero="1199887766"
       />
     </main>
   );

@@ -38,3 +38,21 @@
 ## Conteúdo a confirmar com o salão
 - Procedimentos específicos, valores, disponibilidade e horários em feriados
 - Autorização de uso comercial de fotos/vídeos públicos do Instagram
+
+## Notas de proveniência (rodapé público)
+- Página de demonstração com dados públicos do CSV, da ficha do Google Maps e do Instagram oficial @semprebellaam, consultados em 29/12/2026.
+- Cards reúnem áreas e temas com fonte real (destaques do Instagram e chips de avaliações do Google); procedimentos específicos, valores, textos descritivos e disponibilidade são ilustrativos e devem ser confirmados com o estabelecimento.
+- Nota 4,5 e 139 avaliações conforme o CSV e a ficha do Maps em 29/12/2026.
+- Endereço: bairro "Nossa Sra. das Graças" no CSV/Maps e "Vieiralves" na bio para o mesmo nº 136 da Rua Rio Mar; prefixo "Sempre Bella Centro de Beleza - " do CSV removido.
+- Horário conforme Maps (a bio não informa horário). Facebook consta como "—" no CSV e não é exibido.
+- Logo, fotos e vídeos são publicações públicas do perfil oficial — autorização de uso comercial a confirmar.
+
+## QA — 30/12/2026 (pós-refatoração)
+- Componentes compartilhados em `src/components/landing/*` (rodapé, barra mobile, hero, galeria, serviços, ícones, analytics, reveal).
+- `npm run lint` e `npx tsc --noEmit`: OK.
+- Overflow horizontal: 0 em 320/390/1440.
+- Imagens quebradas: 0 (após scroll).
+- axe-core (wcag2a, wcag2aa): 0 violações em 320/390/1440.
+- Analytics: `click_whatsapp`/`click_tel` no `dataLayer`; GA4 só carrega com `NEXT_PUBLIC_GA4_ID`.
+- Scroll reveal via `RevelarScroll`, respeitando `prefers-reduced-motion`.
+- Política de privacidade em `/politica-de-privacidade`; nota do hero corrigida (sem duplicar `,0`).

@@ -44,14 +44,13 @@ next-env.d.ts
 __pycache__/
 *.pyc
 
-# leads (fonte local) e artefatos derivados
-/data/leads/
+# artefatos derivados
 /data/out/
 
 # planilhas/exportações locais
 *.xlsx
 
-# CSVs do google-maps-scraper-kit (fonte local, só em data/leads/)
+# CSVs locais (a base de leads vive em ../google-maps-scraper-kit/leads/)
 /*.csv
 
 # planos de design temporários

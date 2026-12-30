@@ -1,177 +1,146 @@
 import Link from "next/link";
+import styles from "./footer-lgpd.module.css";
 
 interface FooterLGPDProps {
   nomeClinica: string;
   cnpj?: string;
+  telefone?: string;
+  whatsappNumero?: string;
+  whatsappMensagem?: string;
+  endereco?: string;
+  email?: string;
+  instagramUrl?: string;
+  facebookUrl?: string;
+  politicaPrivacidadeUrl?: string;
 }
 
-export function FooterLGPD({ nomeClinica, cnpj }: FooterLGPDProps) {
-  const cnpjDisplay = cnpj ? `CNPJ: ${cnpj.replace(/^(\d{2})(\d{3})(\d{3})(\d{4})$/, '$1.$2.$3-$4')}` : "";
+function formatarCnpj(cnpj?: string): string {
+  if (!cnpj) return "";
+  const digitos = cnpj.replace(/\D/g, "");
+  if (digitos.length !== 14) return cnpj;
+  return digitos.replace(/^(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})$/, "$1.$2.$3/$4-$5");
+}
+
+export function FooterLGPD({
+  nomeClinica,
+  cnpj,
+  telefone,
+  whatsappNumero,
+  whatsappMensagem = "Olá, gostaria de mais informações",
+  endereco,
+  email,
+  instagramUrl,
+  facebookUrl,
+  politicaPrivacidadeUrl = "/politica-de-privacidade",
+}: FooterLGPDProps) {
+  const cnpjDisplay = formatarCnpj(cnpj);
+  const telefoneUrl = telefone ? `tel:${telefone.replace(/\D/g, "")}` : null;
+  const whatsappUrl = whatsappNumero
+    ? `https://wa.me/${whatsappNumero.replace(/\D/g, "")}?text=${encodeURIComponent(whatsappMensagem)}`
+    : null;
 
   return (
-    <footer style={{ 
-      padding: "24px 0",
-      background: "#ffffff",
-      borderTop: "1px solid #e5e7eb"
-    }}>
-      <div style={{ 
-        maxWidth: "1200px",
-        margin: "0 auto",
-        padding: "0 16px",
-        display: "grid",
-        gridTemplateColumns: "1fr 1fr 1fr 1fr",
-        gap: "32px"
-      }}>
-        <div>
-          <h3 style={{ 
-            fontSize: "18px",
-            fontWeight: "bold",
-            marginBottom: "12px",
-            color: "#171717"
-          }}>
-            {nomeClinica}
-          </h3>
-          <p style={{ 
-            fontSize: "14px",
-            color: "#666"
-          }}>
-            {cnpjDisplay}
-          </p>
+    <footer className={styles.footer}>
+      <div className={styles.inner}>
+        <div className={styles.bloco}>
+          <p className={styles.nome}>{nomeClinica}</p>
+          {cnpjDisplay ? <p className={styles.texto}>CNPJ: {cnpjDisplay}</p> : null}
+          {endereco ? <p className={styles.texto}>{endereco}</p> : null}
         </div>
-        <div>
-          <h4 style={{ 
-            fontSize: "15px",
-            fontWeight: "500",
-            marginBottom: "12px",
-            color: "#171717"
-          }}>
-            Links Rápidos
-          </h4>
-          <ul style={{ 
-            listStyle: "none",
-            padding: 0
-          }}>
-            <li style={{ 
-              marginBottom: "8px",
-              fontSize: "14px"
-            }}>
-              <Link 
-                href="/" 
-                style={{ 
-                  color: "#666",
-                  textDecoration: "none",
-                  transition: "color 0.3s"
-                }}
-                >
+
+        <nav className={styles.bloco} aria-label="Navegação do rodapé">
+          <h2 className={styles.titulo}>Links rápidos</h2>
+          <ul className={styles.lista}>
+            <li>
+              <Link className={styles.link} href="/">
                 Home
-                </Link>
+              </Link>
             </li>
-            <li style={{ 
-              marginBottom: "8px",
-              fontSize: "14px"
-            }}>
-              <a 
-                href="#servicos" 
-                style={{ 
-                  color: "#666",
-                  textDecoration: "none",
-                  transition: "color 0.3s"
-                }}
-                >
+            <li>
+              <a className={styles.link} href="#servicos">
                 Serviços
-                </a>
+              </a>
             </li>
-            <li style={{ 
-              marginBottom: "8px",
-              fontSize: "14px"
-            }}>
-              <a 
-                href="#depoimentos" 
-                style={{ 
-                  color: "#666",
-                  textDecoration: "none",
-                  transition: "color 0.3s"
-                }}
-                >
+            <li>
+              <a className={styles.link} href="#depoimentos">
                 Depoimentos
-                </a>
+              </a>
             </li>
-            <li style={{ 
-              marginBottom: "8px",
-              fontSize: "14px"
-            }}>
-              <a 
-                href="#contato" 
-                style={{ 
-                  color: "#666",
-                  textDecoration: "none",
-                  transition: "color 0.3s"
-                }}
-                >
+            <li>
+              <a className={styles.link} href="#contato">
                 Contato
-                </a>
+              </a>
             </li>
           </ul>
-        </div>
-        <div>
-          <h4 style={{ 
-            fontSize: "15px",
-            fontWeight: "500",
-            marginBottom: "12px",
-            color: "#171717"
-          }}>
-            Redes Sociais
-          </h4>
-          <ul style={{ 
-            listStyle: "none",
-            padding: 0
-          }}>
-            <li style={{ 
-              marginBottom: "8px",
-              fontSize: "14px"
-            }}>
-              <a 
-                href="#" 
-                style={{ 
-                  color: "#666",
-                  textDecoration: "none",
-                  transition: "color 0.3s"
-                }}
+        </nav>
+
+        <div className={styles.bloco}>
+          <h2 className={styles.titulo}>Contato</h2>
+          <ul className={styles.lista}>
+            {whatsappUrl ? (
+              <li>
+                <a
+                  className={styles.link}
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
-                Instagram
+                  WhatsApp
                 </a>
-            </li>
-            <li style={{ 
-              marginBottom: "8px",
-              fontSize: "14px"
-            }}>
-              <a 
-                href="#" 
-                style={{ 
-                  color: "#666",
-                  textDecoration: "none",
-                  transition: "color 0.3s"
-                }}
+              </li>
+            ) : null}
+            {telefoneUrl && telefone ? (
+              <li>
+                <a className={styles.link} href={telefoneUrl}>
+                  {telefone}
+                </a>
+              </li>
+            ) : null}
+            {email ? (
+              <li>
+                <a className={styles.link} href={`mailto:${email}`}>
+                  {email}
+                </a>
+              </li>
+            ) : null}
+            {instagramUrl ? (
+              <li>
+                <a
+                  className={styles.link}
+                  href={instagramUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
-                Facebook
+                  Instagram
                 </a>
-            </li>
+              </li>
+            ) : null}
+            {facebookUrl ? (
+              <li>
+                <a
+                  className={styles.link}
+                  href={facebookUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Facebook
+                </a>
+              </li>
+            ) : null}
           </ul>
         </div>
       </div>
 
-      <div style={{ 
-        marginTop: "32px",
-        paddingTop: "24px",
-        borderTop: "1px solid #e5e7eb",
-        textAlign: "center"
-      }}>
-        <p style={{ 
-          fontSize: "12px",
-          color: "#999"
-        }}>
-          {cnpjDisplay} • Política de Privacidade • Termos de Uso • Consentimento LGPD
+      <div className={styles.base}>
+        <p className={styles.texto}>
+          © {nomeClinica}
+          {cnpjDisplay ? ` · CNPJ: ${cnpjDisplay}` : ""} · Dados tratados conforme a LGPD.
         </p>
+        {politicaPrivacidadeUrl ? (
+          <a className={styles.link} href={politicaPrivacidadeUrl}>
+            Política de Privacidade
+          </a>
+        ) : null}
       </div>
     </footer>
   );

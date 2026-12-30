@@ -32,6 +32,7 @@ export interface ClienteDemo {
   readonly telefone: string;
   readonly telefoneE164: string;
   readonly endereco: string;
+  readonly horarioResumo: string;
   readonly bairro: string;
   readonly bairroInstagram: string;
   readonly cidade: string;
@@ -61,6 +62,8 @@ export const cliente: ClienteDemo = {
   telefoneE164: "+5592999994050",
   endereco:
     "Salão de Beleza) e Sala 3 (Barbearia - Av. Mário Ypiranga, 443 - Sl 2 - Adrianópolis, Manaus - AM, 69057-001",
+  horarioResumo:
+    "Segunda a sábado, das 8h às 20h (bio do Instagram). Em feriados, confirme pelo WhatsApp.",
   bairro: "Adrianópolis",
   bairroInstagram: "Adrianópolis, Manaus/AM",
   cidade: "Manaus - AM",

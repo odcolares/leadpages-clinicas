@@ -1,0 +1,369 @@
+﻿.container {
+  width: min(100%, 1120px);
+  margin-inline: auto;
+}
+
+.rodape {
+  margin: 0 0.625rem 0.625rem;
+  padding: 3.5rem 2rem 2rem;
+  border-radius: 0.75rem;
+  background: var(--surface-inverse);
+  color: var(--ink-inverse);
+  font-size: 0.85rem;
+}
+
+.rodapeTop {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.marca {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  min-width: 0;
+}
+
+.marcaCabecalho {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.logoWrap {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex: none;
+  overflow: hidden;
+  border-radius: 999px;
+  border: 1px solid color-mix(in oklab, var(--ink-inverse) 18%, transparent);
+  background: color-mix(in oklab, var(--ink-inverse) 12%, transparent);
+}
+
+.logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.nome {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--ink-inverse);
+}
+
+.categoria {
+  margin: 0.15rem 0 0;
+  font-size: 0.78rem;
+  color: color-mix(in oklab, var(--ink-inverse) 70%, transparent);
+}
+
+.endereco,
+.horario,
+.aviso {
+  margin: 0;
+  max-width: 56ch;
+  line-height: 1.6;
+  color: color-mix(in oklab, var(--ink-inverse) 70%, transparent);
+  overflow-wrap: anywhere;
+}
+
+.aviso {
+  font-size: 0.76rem;
+  color: color-mix(in oklab, var(--ink-inverse) 60%, transparent);
+}
+
+.rotulo {
+  margin: 0 0 0.75rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: color-mix(in oklab, var(--ink-inverse) 60%, transparent);
+}
+
+.navegacao {
+  min-width: 0;
+}
+
+.navegacaoLista {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.35rem;
+  background: color-mix(in oklab, var(--ink-inverse) 6%, transparent);
+  color: var(--ink-inverse);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color 180ms var(--easing-brand, cubic-bezier(0.23, 1, 0.32, 1)),
+    color 180ms var(--easing-brand, cubic-bezier(0.23, 1, 0.32, 1));
+}
+
+
+
+.contato {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 50px;
+  padding: 0.85rem 1.25rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: var(--brand-whatsapp);
+  color: var(--ink-inverse);
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 10px 24px color-mix(in oklab, var(--brand-whatsapp) 30%, transparent);
+  transition:
+    transform 160ms var(--easing-brand, cubic-bezier(0.23, 1, 0.32, 1)),
+    background-color 180ms var(--easing-brand, cubic-bezier(0.23, 1, 0.32, 1));
+}
+
+.botao:active {
+  transform: scale(0.975);
+}
+
+.telefone {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--ink-inverse);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--accent-decorative);
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}
+
+
+
+.redes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.icone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 0.5rem;
+  border: 1px solid color-mix(in oklab, var(--ink-inverse) 14%, transparent);
+  background: color-mix(in oklab, var(--ink-inverse) 8%, transparent);
+  color: var(--ink-inverse);
+  transition:
+    background-color 180ms var(--easing-brand, cubic-bezier(0.23, 1, 0.32, 1)),
+    color 180ms var(--easing-brand, cubic-bezier(0.23, 1, 0.32, 1)),
+    transform 180ms var(--easing-brand, cubic-bezier(0.23, 1, 0.32, 1));
+}
+
+
+
+.rodapeBase {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid color-mix(in oklab, var(--ink-inverse) 14%, transparent);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+}
+
+.copyright {
+  margin: 0;
+  font-size: 0.78rem;
+  color: color-mix(in oklab, var(--ink-inverse) 65%, transparent);
+}
+
+.baseLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+.linkBase {
+  color: var(--ink-inverse);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--accent-decorative);
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+
+
+.navLink:focus-visible,
+.botao:focus-visible,
+.telefone:focus-visible,
+.icone:focus-visible,
+.linkBase:focus-visible,
+.botaoMobile:focus-visible {
+  outline: 3px solid var(--accent-decorative);
+  outline-offset: 3px;
+}
+
+/* Barra fixa de conversão no mobile */
+
+.barraMobile {
+  display: none;
+}
+
+.botaoMobile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 46px;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 160ms var(--easing-brand, cubic-bezier(0.23, 1, 0.32, 1)),
+    background-color 180ms var(--easing-brand, cubic-bezier(0.23, 1, 0.32, 1)),
+    color 180ms var(--easing-brand, cubic-bezier(0.23, 1, 0.32, 1));
+}
+
+.botaoMobile:active {
+  transform: scale(0.975);
+}
+
+.botaoMobilePrimario {
+  background: var(--brand-whatsapp);
+  color: var(--ink-inverse);
+  box-shadow: 0 10px 24px color-mix(in oklab, var(--brand-whatsapp) 25%, transparent);
+}
+
+
+
+.botaoMobileSecundario {
+  background: transparent;
+  border-color: var(--accent-brand);
+  color: var(--accent-brand);
+}
+
+
+
+@media (max-width: 900px) {
+  .rodapeTop {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .marca {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .rodape {
+    margin: 0;
+    padding: 2.5rem 1rem 6.5rem;
+    border-radius: 0;
+  }
+
+  .rodapeTop {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .navegacaoLista {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .barraMobile {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 40;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 0.6rem;
+    padding: 0.7rem calc(1rem + env(safe-area-inset-right, 0px)) calc(0.7rem + env(safe-area-inset-bottom, 0px)) calc(1rem + env(safe-area-inset-left, 0px));
+    background: var(--surface-elevated);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid var(--border-subtle);
+    box-shadow: 0 -8px 24px color-mix(in oklab, var(--ink-primary) 10%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navLink,
+  .botao,
+  .icone,
+  .botaoMobile {
+    transition: none;
+  }
+
+  .botao:active,
+  .botao:hover,
+  .icone:hover,
+  .botaoMobile:active {
+    transform: none;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .navLink:hover {
+  background: color-mix(in oklab, var(--ink-inverse) 12%, transparent);
+  color: var(--accent-decorative);
+}
+  .botao:hover {
+  background: color-mix(in oklab, var(--brand-whatsapp) 82%, var(--ink-primary));
+  transform: translateY(-2px);
+}
+  .telefone:hover {
+  color: var(--accent-decorative);
+}
+  .icone:hover {
+  background: color-mix(in oklab, var(--ink-inverse) 16%, transparent);
+  color: var(--accent-decorative);
+  transform: translateY(-2px);
+}
+  .linkBase:hover {
+  color: var(--accent-decorative);
+}
+  .botaoMobilePrimario:hover {
+  background: color-mix(in oklab, var(--brand-whatsapp) 82%, var(--ink-primary));
+}
+  .botaoMobileSecundario:hover {
+  background: var(--accent-brand);
+  color: var(--ink-inverse);
+}
+}

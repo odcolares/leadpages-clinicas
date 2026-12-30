@@ -23,9 +23,9 @@ Converter visitante em contato (WhatsApp, ligação, formulário/mapa) rapidamen
 Esta seção define o fluxo padrão para evitar duplicidade e manter consistência.
 
 ### 1) Fonte de leads (google-maps-scraper-kit)
-- A fonte oficial de leads é o **CSV padronizado** gerado no `google-maps-scraper-kit`.
+- A fonte oficial de leads é o **CSV padronizado** gerado no `google-maps-scraper-kit`, armazenado em `google-maps-scraper-kit/leads/`.
 - Formato: separador `;`, UTF-8 com BOM, 12 colunas, nota em PT-BR (ex.: `4,7`), vazio como `-`.
-- O CSV pode ser **copiado manualmente** para `leadpages-clinicas/data/leads/` **ou** informado por caminho (`--source "C:\...\arquivo.csv"`).
+- O CSV é consumido por caminho (`--source "C:\...\google-maps-scraper-kit\leads\arquivo.csv"`); não há cópia manual em `leadpages-clinicas`.
 - O CSV permanece como **fonte**; o leadpages gera `data/out/<slug>.lead.json` como **artefato normalizado interno** (não substitui o CSV).
 - Repositórios não acoplados: o kit gera o lead; o leadpages consome o arquivo.
 
@@ -66,7 +66,6 @@ Todos os clientes devem seguir este padrão:
 ```text
 leadpages-clinicas/
   data/
-    leads/                              # CSVs do google-maps-scraper-kit (fonte)
     out/                                # JSON normalizado derivado (interno)
   public/
     images/
@@ -85,13 +84,13 @@ leadpages-clinicas/
 ## Como gerar nova demo (papéis)
 
 ### Seu papel
-1. Gerar o lead no `google-maps-scraper-kit` (CSV).
-2. Copiar o CSV para `data/leads/` ou informar o caminho do arquivo.
+1. Gerar o lead no `google-maps-scraper-kit` (CSV em `google-maps-scraper-kit/leads/`).
+2. Informar o caminho do CSV.
 3. Informar qual cliente gerar: **arquivo + nome exato do cliente**.
 
 Exemplo:
 ```text
-/demo-cliente-identidade-real @data/leads/saloes_manaus_11b63529.csv "Sua Hora Unha Manaus"
+/demo-cliente-identidade-real @../google-maps-scraper-kit/leads/saloes_manaus_11b63529.csv "Sua Hora Unha Manaus"
 ```
 
 ### Meu papel
@@ -139,6 +138,8 @@ Detalhamento completo (domínio, renovação, regras de suporte, margem e hosped
 - Tráfego pago
 
 ## Workflows Emil (QA)
+
+Skills de projeto registradas em `../.commandcode/skills/`: `/prototype`, `/animate`, `/break-ui`, `/review-animations`, `/learn-taste`, `/lp-builder`, `/lp-qa`.
 
 Aplicar na ordem antes de entregar:
 
@@ -219,7 +220,6 @@ leadpages-clinicas/
   docs/
     PADRAO-IDENTIDADE-CLIENTE.md
   data/
-    leads/                      # CSVs do google-maps-scraper-kit (fonte; gitignored conforme política)
     out/                        # JSON derivado normalizado (interno)
   public/
     images/<slug>/              # assets reais por cliente
@@ -237,7 +237,9 @@ leadpages-clinicas/
       clinic-estetica/          # template genérico/legado
       clinica-odontologia/      # template genérico/legado
       clinica-otica/            # template genérico/legado
-    components/                 # componentes base (em evolução para landing/*)
+    components/
+      landing/                  # compartilhados: rodapé, hero, galeria, serviços, ícones, analytics, reveal
+      *.tsx                     # componentes base/legado
   next.config.ts
   package.json
   README.md

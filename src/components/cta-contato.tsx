@@ -18,7 +18,7 @@ export function CtaContato({
   const whatsappUrl = `https://wa.me/${whatsappNumero}?text=${encodeURIComponent(whatsappMensagem)}`;
 
   return (
-    <section style={{ 
+    <section id="contato" style={{ 
       padding: "20px 0",
       background: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
       color: "#ffffff"
@@ -65,7 +65,7 @@ export function CtaContato({
                 padding: "16px 32px",
                 borderRadius: "30px",
                 background: "#ffffff",
-                color: "#25D366",
+                color: "#075E54",
                 fontSize: "16px",
                 fontWeight: "600",
                 textDecoration: "none",

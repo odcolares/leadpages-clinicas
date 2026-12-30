@@ -1,0 +1,12 @@
+/* Tokens derivados da identidade real de @clinicadipelli — validar contraste WCAG AA antes de usar */
+/* Copiar para a classe .root do CSS Module do cliente (não usar :root global) */
+.root {
+  --marca-primaria: oklch(0.3553 0.2218 273.4); /* cor dominante cromática */
+  --marca-profunda: oklch(0.2322 0.0307 61.0); /* cor escura medida ou derivada */
+  --marca-fundo: oklch(0.9823 0.0029 84.6); /* cor clara dominante */
+  --marca-acento: oklch(0.6523 0.0694 41.3); /* segundo tom cromático */
+  --marca-acento-suave: oklch(0.6523 0.0694 41.3); /* tom claro cromático */
+  --marca-texto: oklch(0.2700 0.0300 273.4); /* neutro derivado do matiz da marca */
+  --marca-borda: oklch(0.8700 0.0079 84.6); /* neutro derivado do matiz do fundo */
+  --marca-whatsapp: oklch(0.5192 0.113 160.3); /* verde de conversão (constante, não vem da marca) */
+}

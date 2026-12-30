@@ -1,0 +1,739 @@
+{
+  "coletadoEm": "2026-12-30T20:03:46.891502+00:00",
+  "fonte": "https://www.instagram.com/clinicadipelli/?hl=pt-br",
+  "perfil": {
+    "handle": "clinicadipelli",
+    "nomeExibicao": "Clínica Di Pelli",
+    "url": "https://www.instagram.com/clinicadipelli",
+    "bio": "▫️Clínica Dermatológica e Estética Avançada \n▫️Injetáveis 💉 @dralarissamacedo \n▫️Laser 💫\n▫️Capilar 💆🏻‍♀️\n▫️Ultraformer MPT \n▫️Informações ⤵️",
+    "metricas": {
+      "seguidores": "18K",
+      "seguindo": "5,965",
+      "posts": "3,720"
+    }
+  },
+  "caminhoAssets": "public/images/clinica-di-pelli",
+  "assets": [
+    {
+      "arquivo": "public/images/clinica-di-pelli/logo.jpg",
+      "tipo": "logo"
+    },
+    {
+      "arquivo": "public/images/clinica-di-pelli/post-01.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/clinica-di-pelli/post-02.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/clinica-di-pelli/post-03.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/clinica-di-pelli/post-04.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/clinica-di-pelli/post-05.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/clinica-di-pelli/post-06.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/clinica-di-pelli/post-07.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/clinica-di-pelli/destaque-01.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/clinica-di-pelli/destaque-02.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/clinica-di-pelli/destaque-03.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/clinica-di-pelli/destaque-04.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/clinica-di-pelli/destaque-05.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/clinica-di-pelli/destaque-06.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/clinica-di-pelli/destaque-07.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/clinica-di-pelli/destaque-08.jpg",
+      "tipo": "destaque"
+    }
+  ],
+  "logo": {
+    "arquivo": "logo.jpg",
+    "largura": 150,
+    "altura": 150
+  },
+  "posts": [
+    {
+      "alt": "Video by Priscila Bianca on June 23, 2026.",
+      "largura": 360,
+      "altura": 640,
+      "autor": "Priscila Bianca",
+      "proprio": false,
+      "arquivo": "post-01.jpg"
+    },
+    {
+      "alt": "Video by Dra Larissa Macêdo | Pele & Cabelo on June 17, 2026.",
+      "largura": 360,
+      "altura": 640,
+      "autor": "Dra Larissa Macêdo | Pele & Cabelo",
+      "proprio": false,
+      "arquivo": "post-02.jpg"
+    },
+    {
+      "alt": "Video by Dra Larissa Macêdo | Pele & Cabelo on June 16, 2026.",
+      "largura": 360,
+      "altura": 640,
+      "autor": "Dra Larissa Macêdo | Pele & Cabelo",
+      "proprio": false,
+      "arquivo": "post-03.jpg"
+    },
+    {
+      "alt": "Video by Dra Larissa Macêdo | Pele & Cabelo on June 12, 2026.",
+      "largura": 361,
+      "altura": 640,
+      "autor": "Dra Larissa Macêdo | Pele & Cabelo",
+      "proprio": false,
+      "arquivo": "post-04.jpg"
+    },
+    {
+      "alt": "Video by Dra Larissa Macêdo | Pele & Cabelo on June 09, 2026.",
+      "largura": 360,
+      "altura": 640,
+      "autor": "Dra Larissa Macêdo | Pele & Cabelo",
+      "proprio": false,
+      "arquivo": "post-05.jpg"
+    },
+    {
+      "alt": "Video by Dra Larissa Macêdo | Pele & Cabelo on June 08, 2026.",
+      "largura": 360,
+      "altura": 640,
+      "autor": "Dra Larissa Macêdo | Pele & Cabelo",
+      "proprio": false,
+      "arquivo": "post-06.jpg"
+    },
+    {
+      "alt": "Photo by Dra Larissa Macêdo | Pele & Cabelo on June 05, 2026.",
+      "largura": 512,
+      "altura": 640,
+      "autor": "Dra Larissa Macêdo | Pele & Cabelo",
+      "proprio": false,
+      "arquivo": "post-07.jpg"
+    }
+  ],
+  "destaques": [
+    {
+      "titulo": "7 anos - Clínica",
+      "url": "https://www.instagram.com/stories/highlights/17965937890721483/?hl=pt-br",
+      "arquivo": "destaque-01.jpg",
+      "alt": "Foto do story no destaque de clinicadipelli",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Laser Quanta ❤️",
+      "url": "https://www.instagram.com/stories/highlights/18016492963422001/?hl=pt-br",
+      "arquivo": "destaque-02.jpg",
+      "alt": "Foto do story no destaque de clinicadipelli",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Botox",
+      "url": "https://www.instagram.com/stories/highlights/17848677259269797/?hl=pt-br",
+      "arquivo": "destaque-03.jpg",
+      "alt": "Foto do story no destaque de clinicadipelli",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Ultraformer lll",
+      "url": "https://www.instagram.com/stories/highlights/17910759700972706/?hl=pt-br",
+      "arquivo": "destaque-04.jpg",
+      "alt": "Foto do story no destaque de clinicadipelli",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Limpeza de Pele",
+      "url": "https://www.instagram.com/stories/highlights/17949474946006567/?hl=pt-br",
+      "arquivo": "destaque-05.jpg",
+      "alt": "Foto do story no destaque de clinicadipelli",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Fotoage",
+      "url": "https://www.instagram.com/stories/highlights/18070412239303101/?hl=pt-br",
+      "arquivo": "destaque-06.jpg",
+      "alt": "Foto do story no destaque de clinicadipelli",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Skinbooster",
+      "url": "https://www.instagram.com/stories/highlights/17920930804178334/?hl=pt-br",
+      "arquivo": "destaque-07.jpg",
+      "alt": "Foto do story no destaque de clinicadipelli",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Terapia Capilar",
+      "url": "https://www.instagram.com/stories/highlights/17899660679097899/?hl=pt-br",
+      "arquivo": "destaque-08.jpg",
+      "alt": "Foto do story no destaque de clinicadipelli",
+      "largura": 150,
+      "altura": 150
+    }
+  ],
+  "paletaLogo": [
+    {
+      "hex": "#faf9f7",
+      "area": 0.8052,
+      "oklch": [
+        0.9823,
+        0.0029,
+        84.6
+      ],
+      "css": "oklch(0.9823 0.0029 84.6)"
+    },
+    {
+      "hex": "#b5826f",
+      "area": 0.1282,
+      "oklch": [
+        0.6523,
+        0.0694,
+        41.3
+      ],
+      "css": "oklch(0.6523 0.0694 41.3)"
+    },
+    {
+      "hex": "#e4cbbc",
+      "area": 0.0666,
+      "oklch": [
+        0.8589,
+        0.0349,
+        53.0
+      ],
+      "css": "oklch(0.8589 0.0349 53.0)"
+    }
+  ],
+  "paletaPosts": [
+    [
+      {
+        "hex": "#594a3c",
+        "area": 0.3363,
+        "oklch": [
+          0.4203,
+          0.0302,
+          64.9
+        ],
+        "css": "oklch(0.4203 0.0302 64.9)"
+      },
+      {
+        "hex": "#281a0e",
+        "area": 0.2722,
+        "oklch": [
+          0.2322,
+          0.0307,
+          61.0
+        ],
+        "css": "oklch(0.2322 0.0307 61.0)"
+      },
+      {
+        "hex": "#7d6b54",
+        "area": 0.1594,
+        "oklch": [
+          0.5387,
+          0.041,
+          73.6
+        ],
+        "css": "oklch(0.5387 0.0410 73.6)"
+      },
+      {
+        "hex": "#3e3425",
+        "area": 0.0713,
+        "oklch": [
+          0.3313,
+          0.0286,
+          77.6
+        ],
+        "css": "oklch(0.3313 0.0286 77.6)"
+      },
+      {
+        "hex": "#c5b188",
+        "area": 0.0711,
+        "oklch": [
+          0.7673,
+          0.0598,
+          84.9
+        ],
+        "css": "oklch(0.7673 0.0598 84.9)"
+      },
+      {
+        "hex": "#687383",
+        "area": 0.0496,
+        "oklch": [
+          0.552,
+          0.0283,
+          257.7
+        ],
+        "css": "oklch(0.5520 0.0283 257.7)"
+      },
+      {
+        "hex": "#989082",
+        "area": 0.0401,
+        "oklch": [
+          0.6562,
+          0.0224,
+          81.7
+        ],
+        "css": "oklch(0.6562 0.0224 81.7)"
+      }
+    ],
+    [
+      {
+        "hex": "#131c24",
+        "area": 0.1133,
+        "oklch": [
+          0.2215,
+          0.0205,
+          245.7
+        ],
+        "css": "oklch(0.2215 0.0205 245.7)"
+      },
+      {
+        "hex": "#a5a8a2",
+        "area": 0.1123,
+        "oklch": [
+          0.7274,
+          0.0092,
+          128.6
+        ],
+        "css": "oklch(0.7274 0.0092 128.6)"
+      },
+      {
+        "hex": "#857f77",
+        "area": 0.2024,
+        "oklch": [
+          0.5994,
+          0.014,
+          75.3
+        ],
+        "css": "oklch(0.5994 0.0140 75.3)"
+      },
+      {
+        "hex": "#1b2f43",
+        "area": 0.0921,
+        "oklch": [
+          0.2982,
+          0.0449,
+          249.5
+        ],
+        "css": "oklch(0.2982 0.0449 249.5)"
+      },
+      {
+        "hex": "#4d3a3d",
+        "area": 0.092,
+        "oklch": [
+          0.3704,
+          0.0273,
+          7.9
+        ],
+        "css": "oklch(0.3704 0.0273 7.9)"
+      },
+      {
+        "hex": "#b3c4c4",
+        "area": 0.0773,
+        "oklch": [
+          0.8073,
+          0.0186,
+          196.8
+        ],
+        "css": "oklch(0.8073 0.0186 196.8)"
+      },
+      {
+        "hex": "#134777",
+        "area": 0.0696,
+        "oklch": [
+          0.3909,
+          0.0974,
+          250.6
+        ],
+        "css": "oklch(0.3909 0.0974 250.6)"
+      },
+      {
+        "hex": "#ac1517",
+        "area": 0.0662,
+        "oklch": [
+          0.4763,
+          0.1829,
+          27.5
+        ],
+        "css": "oklch(0.4763 0.1829 27.5)"
+      }
+    ],
+    [
+      {
+        "hex": "#2502a5",
+        "area": 0.3932,
+        "oklch": [
+          0.3426,
+          0.2164,
+          273.5
+        ],
+        "css": "oklch(0.3426 0.2164 273.5)"
+      },
+      {
+        "hex": "#0b093e",
+        "area": 0.1526,
+        "oklch": [
+          0.1925,
+          0.096,
+          274.2
+        ],
+        "css": "oklch(0.1925 0.0960 274.2)"
+      },
+      {
+        "hex": "#2c0eba",
+        "area": 0.2043,
+        "oklch": [
+          0.3805,
+          0.2324,
+          273.6
+        ],
+        "css": "oklch(0.3805 0.2324 273.6)"
+      },
+      {
+        "hex": "#080177",
+        "area": 0.1013,
+        "oklch": [
+          0.2616,
+          0.1752,
+          266.8
+        ],
+        "css": "oklch(0.2616 0.1752 266.8)"
+      },
+      {
+        "hex": "#3829c6",
+        "area": 0.0818,
+        "oklch": [
+          0.4259,
+          0.2261,
+          275.2
+        ],
+        "css": "oklch(0.4259 0.2261 275.2)"
+      },
+      {
+        "hex": "#807ae0",
+        "area": 0.0494,
+        "oklch": [
+          0.6313,
+          0.1499,
+          283.9
+        ],
+        "css": "oklch(0.6313 0.1499 283.9)"
+      },
+      {
+        "hex": "#191464",
+        "area": 0.0174,
+        "oklch": [
+          0.2666,
+          0.1329,
+          275.2
+        ],
+        "css": "oklch(0.2666 0.1329 275.2)"
+      }
+    ]
+  ],
+  "paletaCombinada": [
+    {
+      "hex": "#faf9f7",
+      "area": 0.2013,
+      "oklch": [
+        0.9823,
+        0.0029,
+        84.6
+      ],
+      "css": "oklch(0.9823 0.0029 84.6)"
+    },
+    {
+      "hex": "#2706ac",
+      "area": 0.1494,
+      "oklch": [
+        0.3553,
+        0.2218,
+        273.4
+      ],
+      "css": "oklch(0.3553 0.2218 273.4)"
+    },
+    {
+      "hex": "#56473c",
+      "area": 0.1071,
+      "oklch": [
+        0.4101,
+        0.0272,
+        58.1
+      ],
+      "css": "oklch(0.4101 0.0272 58.1)"
+    },
+    {
+      "hex": "#281a0e",
+      "area": 0.068,
+      "oklch": [
+        0.2322,
+        0.0307,
+        61.0
+      ],
+      "css": "oklch(0.2322 0.0307 61.0)"
+    },
+    {
+      "hex": "#888279",
+      "area": 0.0606,
+      "oklch": [
+        0.6092,
+        0.0152,
+        78.2
+      ],
+      "css": "oklch(0.6092 0.0152 78.2)"
+    },
+    {
+      "hex": "#7d6b54",
+      "area": 0.0398,
+      "oklch": [
+        0.5387,
+        0.041,
+        73.6
+      ],
+      "css": "oklch(0.5387 0.0410 73.6)"
+    },
+    {
+      "hex": "#0b093e",
+      "area": 0.0382,
+      "oklch": [
+        0.1925,
+        0.096,
+        274.2
+      ],
+      "css": "oklch(0.1925 0.0960 274.2)"
+    },
+    {
+      "hex": "#b5826f",
+      "area": 0.0321,
+      "oklch": [
+        0.6523,
+        0.0694,
+        41.3
+      ],
+      "css": "oklch(0.6523 0.0694 41.3)"
+    },
+    {
+      "hex": "#131c24",
+      "area": 0.0283,
+      "oklch": [
+        0.2215,
+        0.0205,
+        245.7
+      ],
+      "css": "oklch(0.2215 0.0205 245.7)"
+    },
+    {
+      "hex": "#a5a8a2",
+      "area": 0.0281,
+      "oklch": [
+        0.7274,
+        0.0092,
+        128.6
+      ],
+      "css": "oklch(0.7274 0.0092 128.6)"
+    },
+    {
+      "hex": "#080177",
+      "area": 0.0253,
+      "oklch": [
+        0.2616,
+        0.1752,
+        266.8
+      ],
+      "css": "oklch(0.2616 0.1752 266.8)"
+    },
+    {
+      "hex": "#1b2f43",
+      "area": 0.023,
+      "oklch": [
+        0.2982,
+        0.0449,
+        249.5
+      ],
+      "css": "oklch(0.2982 0.0449 249.5)"
+    },
+    {
+      "hex": "#3829c6",
+      "area": 0.0204,
+      "oklch": [
+        0.4259,
+        0.2261,
+        275.2
+      ],
+      "css": "oklch(0.4259 0.2261 275.2)"
+    },
+    {
+      "hex": "#b3c4c4",
+      "area": 0.0193,
+      "oklch": [
+        0.8073,
+        0.0186,
+        196.8
+      ],
+      "css": "oklch(0.8073 0.0186 196.8)"
+    },
+    {
+      "hex": "#3e3425",
+      "area": 0.0178,
+      "oklch": [
+        0.3313,
+        0.0286,
+        77.6
+      ],
+      "css": "oklch(0.3313 0.0286 77.6)"
+    },
+    {
+      "hex": "#c5b188",
+      "area": 0.0178,
+      "oklch": [
+        0.7673,
+        0.0598,
+        84.9
+      ],
+      "css": "oklch(0.7673 0.0598 84.9)"
+    },
+    {
+      "hex": "#134777",
+      "area": 0.0174,
+      "oklch": [
+        0.3909,
+        0.0974,
+        250.6
+      ],
+      "css": "oklch(0.3909 0.0974 250.6)"
+    },
+    {
+      "hex": "#e4cbbc",
+      "area": 0.0167,
+      "oklch": [
+        0.8589,
+        0.0349,
+        53.0
+      ],
+      "css": "oklch(0.8589 0.0349 53.0)"
+    },
+    {
+      "hex": "#ac1517",
+      "area": 0.0165,
+      "oklch": [
+        0.4763,
+        0.1829,
+        27.5
+      ],
+      "css": "oklch(0.4763 0.1829 27.5)"
+    },
+    {
+      "hex": "#687383",
+      "area": 0.0124,
+      "oklch": [
+        0.552,
+        0.0283,
+        257.7
+      ],
+      "css": "oklch(0.5520 0.0283 257.7)"
+    },
+    {
+      "hex": "#807ae0",
+      "area": 0.0123,
+      "oklch": [
+        0.6313,
+        0.1499,
+        283.9
+      ],
+      "css": "oklch(0.6313 0.1499 283.9)"
+    },
+    {
+      "hex": "#191464",
+      "area": 0.0043,
+      "oklch": [
+        0.2666,
+        0.1329,
+        275.2
+      ],
+      "css": "oklch(0.2666 0.1329 275.2)"
+    }
+  ],
+  "tokens": {
+    "--marca-primaria": {
+      "css": "oklch(0.3553 0.2218 273.4)",
+      "hex": "#2706ac",
+      "origem": "cor dominante cromática"
+    },
+    "--marca-profunda": {
+      "css": "oklch(0.2322 0.0307 61.0)",
+      "hex": "#281a0e",
+      "origem": "cor escura medida ou derivada"
+    },
+    "--marca-fundo": {
+      "css": "oklch(0.9823 0.0029 84.6)",
+      "hex": "#faf9f7",
+      "origem": "cor clara dominante"
+    },
+    "--marca-acento": {
+      "css": "oklch(0.6523 0.0694 41.3)",
+      "hex": "#b5826f",
+      "origem": "segundo tom cromático"
+    },
+    "--marca-acento-suave": {
+      "css": "oklch(0.6523 0.0694 41.3)",
+      "hex": "#b5826f",
+      "origem": "tom claro cromático"
+    },
+    "--marca-texto": {
+      "css": "oklch(0.2700 0.0300 273.4)",
+      "hex": "",
+      "origem": "neutro derivado do matiz da marca"
+    },
+    "--marca-borda": {
+      "css": "oklch(0.8700 0.0079 84.6)",
+      "hex": "",
+      "origem": "neutro derivado do matiz do fundo"
+    },
+    "--marca-whatsapp": {
+      "css": "oklch(0.5192 0.113 160.3)",
+      "hex": "",
+      "origem": "verde de conversão (constante, não vem da marca)"
+    }
+  },
+  "avisos": [
+    "Contraste --marca-acento sobre fundo = 3.12:1 (< 4,5:1); use apenas em decoração ou escureça o tom antes de aplicar em texto."
+  ],
+  "nota": "Dados públicos para revisão humana. Não inventar preços, depoimentos nem serviços."
+}

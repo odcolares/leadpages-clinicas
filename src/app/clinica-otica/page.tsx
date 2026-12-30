@@ -1,4 +1,4 @@
-import { Hero } from "@/components/hero";
+﻿import { Hero } from "@/components/hero";
 import { Servicos } from "@/components/servicos";
 import { Depoimentos } from "@/components/depoimentos";
 import { Faq } from "@/components/faq";
@@ -12,7 +12,7 @@ export const metadata = {
 
 export default function ClinicOfticaPage() {
   return (
-    <main className="min-h-screen">
+    <main className="min-h-svh">
       {/* Hero Section */}
       <Hero
         title="Cuidado com a visão começa aqui — agende seu exame"
@@ -99,6 +99,8 @@ export default function ClinicOfticaPage() {
       <FooterLGPD
         nomeClinica="Ótica Ver e Ver"
         cnpj="55.444.333/0001-22"
+        telefone="(11) 3322-1100"
+        whatsappNumero="1199776655"
       />
     </main>
   );

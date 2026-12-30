@@ -39,3 +39,21 @@
 - Tipos de esmaltação/alongamento, tipos de escova, produtos e valores
 - Tempo de espera no dia e fluxo em feriados
 - Autorização de uso comercial de fotos/vídeos públicos do Instagram
+
+## Notas de proveniência (rodapé público)
+- Página de demonstração com dados públicos do CSV, da ficha do Google Maps e do Instagram oficial @suahoraunhamanaus, consultados em 29/12/2026.
+- Cards reúnem áreas e temas com fonte real (bio do Instagram e nome da ficha do Google); procedimentos específicos, valores, textos descritivos e disponibilidade são ilustrativos e devem ser confirmados com o estabelecimento.
+- Nota 5 e 87 avaliações conforme o CSV (a ficha do Maps em 29/12/2026 exibia 5,0 e 86 avaliações).
+- Endereço idêntico no CSV e no Maps; o bairro São Geraldo vem do CSV/Maps (a bio não cita bairro).
+- Facebook consta como "—" no CSV e não é exibido.
+- Logo, fotos e vídeos são publicações públicas do perfil oficial — autorização de uso comercial a confirmar.
+
+## QA — 30/12/2026 (pós-refatoração)
+- Componentes compartilhados em `src/components/landing/*` (rodapé, barra mobile, hero, galeria, serviços, ícones, analytics, reveal).
+- `npm run lint` e `npx tsc --noEmit`: OK.
+- Overflow horizontal: 0 em 320/390/1440.
+- Imagens quebradas: 0 (após scroll).
+- axe-core (wcag2a, wcag2aa): 0 violações em 320/390/1440.
+- Analytics: `click_whatsapp`/`click_tel` no `dataLayer`; GA4 só carrega com `NEXT_PUBLIC_GA4_ID`.
+- Scroll reveal via `RevelarScroll`, respeitando `prefers-reduced-motion`.
+- Política de privacidade em `/politica-de-privacidade`; nota do hero corrigida (sem duplicar `,0`).

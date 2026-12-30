@@ -64,3 +64,19 @@ Nenhum preço ou depoimento foi inventado. Lista de serviços sinalizada como il
 - Confirmar endereço quando CSV vier truncado (não inventar complemento).
 - Site do lead pode conter Instagram; extrair handle mesmo assim.
 - Acento caramelo é decorativo; texto usa marrom profundo/bege.
+
+## Notas de proveniência (rodapé público)
+- Página de demonstração com dados públicos do Google Maps e do Instagram oficial (@my443beauty); serviços e textos descritivos são ilustrativos e devem ser confirmados com o estabelecimento antes da publicação.
+- Horário de atendimento: a bio do Instagram informa segunda a sábado, das 8h às 20h.
+- Endereço do CSV parece truncado no início ("Salão de Beleza) e Sala 3 ..."); confirmar com o estabelecimento.
+- Logo, fotos e vídeos são publicações públicas do perfil oficial — autorização de uso comercial a confirmar.
+
+## QA — 30/12/2026 (pós-refatoração)
+- Componentes compartilhados em `src/components/landing/*` (rodapé, barra mobile, hero, galeria, serviços, ícones, analytics, reveal).
+- `npm run lint` e `npx tsc --noEmit`: OK.
+- Overflow horizontal: 0 em 320/390/1440.
+- Imagens quebradas: 0 (após scroll).
+- axe-core (wcag2a, wcag2aa): 0 violações em 320/390/1440.
+- Analytics: `click_whatsapp`/`click_tel` no `dataLayer`; GA4 só carrega com `NEXT_PUBLIC_GA4_ID`.
+- Scroll reveal via `RevelarScroll`, respeitando `prefers-reduced-motion`.
+- Política de privacidade em `/politica-de-privacidade`; nota do hero corrigida (sem duplicar `,0`).

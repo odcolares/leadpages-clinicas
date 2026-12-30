@@ -1,3 +1,4 @@
+import { RevelarScroll } from "@/components/landing/revelar-scroll";
 import { Cabecalho } from "./cabecalho";
 import { Contato } from "./contato";
 import { Destaques } from "./destaques";
@@ -22,6 +23,7 @@ export default function SempreBellaPage() {
         <Contato />
       </main>
       <Rodape />
+      <RevelarScroll />
     </>
   );
 }

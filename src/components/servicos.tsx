@@ -11,7 +11,7 @@ interface ServicosProps {
 
 export function Servicos({ servicos, tituloSeção = "Nossos Serviços" }: ServicosProps) {
   return (
-    <section style={{ 
+    <section id="servicos" style={{ 
       padding: "20px 0",
       background: "#f8f9fa"
     }}>
@@ -73,7 +73,7 @@ export function Servicos({ servicos, tituloSeção = "Nossos Serviços" }: Servi
                 <p style={{ 
                   fontSize: "14px",
                   fontWeight: "600",
-                  color: "#059669",
+                  color: "#047857",
                   marginTop: "12px"
                 }}>
                   {servico.preco}

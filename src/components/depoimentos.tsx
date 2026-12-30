@@ -15,7 +15,7 @@ export function Depoimentos({
   tituloSeção = "O que nossos pacientes dizem" 
 }: DepoimentosProps) {
   return (
-    <section style={{ 
+    <section id="depoimentos" style={{ 
       padding: "20px 0",
       background: "#ffffff"
     }}>
@@ -47,7 +47,7 @@ export function Depoimentos({
 
         <div style={{ 
           display: "grid",
-          gridTemplateColumns: "1fr 1fr",
+          gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
           gap: "24px"
         }}>
           {depoimentos.map((d, index) => (

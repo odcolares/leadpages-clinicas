@@ -1,4 +1,4 @@
-import { Hero } from "@/components/hero";
+﻿import { Hero } from "@/components/hero";
 import { Servicos } from "@/components/servicos";
 import { Depoimentos } from "@/components/depoimentos";
 import { Faq } from "@/components/faq";
@@ -12,7 +12,7 @@ export const metadata = {
 
 export default function ClinicEsteticaPage() {
   return (
-    <main className="min-h-screen">
+    <main className="min-h-svh">
       {/* Hero Section */}
       <Hero
         title="Transforme sua aparencia com uma avaliacao personalizada"
@@ -99,6 +99,8 @@ export default function ClinicEsteticaPage() {
       <FooterLGPD
         nomeClinica="Clínica de Estetica Nova Visagem"
         cnpj="12.345.678/0001-99"
+        telefone="(11) 3333-4444"
+        whatsappNumero="11999999999"
       />
     </main>
   );

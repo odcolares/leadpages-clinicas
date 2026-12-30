@@ -1,0 +1,24 @@
+.eyebrowLink {
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--accent-decorative);
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+  transition: color 180ms var(--easing-brand, cubic-bezier(0.23, 1, 0.32, 1));
+}
+
+
+
+.eyebrowLink:focus-visible {
+  outline: 3px solid var(--accent-decorative);
+  outline-offset: 3px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .eyebrowLink:hover {
+  color: var(--ink-primary);
+}
+}
