@@ -8,15 +8,15 @@ export function Contato() {
       <div className={styles.container}>
         <div className={styles.painelContato}>
           <div>
-            <span className={styles.eyebrow} style={{ color: "var(--marca-primaria)" }}>
+            <span className={`${styles.eyebrow} ${styles.contatoEyebrow}`}>
               Fale com o salão
             </span>
             <h2 className={styles.contatoTitulo} id="contato-titulo">
               Pronta para o seu momento de beleza?
             </h2>
             <p className={styles.contatoTexto}>
-              Chame no WhatsApp para agendar, ligue para falar com a equipe ou abra o mapa
-              para encontrar a Sua Hora Unha.
+              Chame no WhatsApp para tirar dúvidas, ligue para falar com a equipe ou abra o mapa
+              oficial para encontrar a {cliente.nome}.
             </p>
             <div className={styles.contatoAcoes}>
               <a
@@ -26,7 +26,7 @@ export function Contato() {
                 rel="noopener noreferrer"
               >
                 <IconeWhatsApp />
-                Agendar pelo WhatsApp
+                Chamar no WhatsApp
                 <IconeSeta tamanho={16} />
               </a>
               <a
@@ -51,7 +51,12 @@ export function Contato() {
                 >
                   <IconeMapa tamanho={16} /> {cliente.endereco}
                 </a>
+                <span className={styles.contatoNota}>{cliente.enderecoNota}</span>
               </p>
+            </div>
+            <div>
+              <p className={styles.contatoRotulo}>Horário de funcionamento</p>
+              <p className={styles.contatoValor}>{cliente.horarioResumo}</p>
             </div>
             <div>
               <p className={styles.contatoRotulo}>Telefone / WhatsApp</p>

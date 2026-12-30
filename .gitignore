@@ -43,3 +43,13 @@ next-env.d.ts
 # python (scripts/identidade_instagram.py)
 __pycache__/
 *.pyc
+
+# leads (fonte local) e artefatos derivados
+/data/leads/
+/data/out/
+
+# planilhas/exportações locais
+*.xlsx
+
+# artefatos de shell
+out.txt

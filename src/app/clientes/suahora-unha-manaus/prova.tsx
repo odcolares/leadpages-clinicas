@@ -4,16 +4,16 @@ import styles from "./suahora-unha-manaus.module.css";
 
 const passos = [
   {
-    titulo: "Escolha o que precisa",
-    texto: "Veja as opções de cuidado e decida o que combina com o seu momento.",
+    titulo: "Tire suas dúvidas",
+    texto: "Chame no WhatsApp para confirmar o fluxo do dia, filas e feriados.",
   },
   {
-    titulo: "Fale direto pelo WhatsApp",
-    texto: `Envie uma mensagem para ${cliente.telefone} ou ligue para combinar o horário.`,
+    titulo: "Compareça no horário",
+    texto: "Funcionamento de segunda a sábado, das 9h às 18h30; domingo fechado.",
   },
   {
-    titulo: "Confirme e venha",
-    texto: `Estamos na ${cliente.endereco}. Abra o mapa para traçar a rota.`,
+    titulo: "Encontre o salão",
+    texto: `Centro Comercial Premium Center, Sala 07, São Geraldo, Manaus - AM. Abra o mapa para traçar a rota.`,
   },
 ];
 
@@ -29,13 +29,15 @@ export function Prova() {
         <div className={styles.provaGrade}>
           <div className={styles.cartaoAvaliacao}>
             <span className={styles.notaGrande}>{cliente.nota}</span>
-            <span className={styles.estrelas} aria-label="Avaliação 4,5 de 5 estrelas">
-              ★★★★☆
+            <span className={styles.estrelas} aria-label={`Avaliação ${cliente.nota} de 5 estrelas`}>
+              ★★★★★
             </span>
             <p className={styles.avaliacoesTotal}>{cliente.avaliacoes} avaliações no Google</p>
             <p className={styles.fonteAvaliacao}>
-              Dado capturado do perfil público do estabelecimento. No Instagram:{" "}
-              {cliente.seguidoresInstagram} seguidores e {cliente.totalPostsInstagram} publicações.
+              O CSV da base registra nota {cliente.nota} e {cliente.avaliacoes} avaliações. Na ficha do
+              Google Maps consultada ao vivo em 29/12/2026, a exibição era 5,0 com 86 avaliações. No
+              Instagram, em 29/12/2026: {cliente.seguidoresInstagram} seguidores e{" "}
+              {cliente.totalPostsInstagram} publicações.
             </p>
             <div className={styles.selos}>
               <a

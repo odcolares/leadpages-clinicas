@@ -1,0 +1,12 @@
+/* Tokens derivados da identidade real de @my443beauty — validar contraste WCAG AA antes de usar */
+/* Copiar para a classe .root do CSS Module do cliente (não usar :root global) */
+.root {
+  --marca-primaria: oklch(0.2600 0.0639 39.0); /* cor dominante cromática */
+  --marca-profunda: oklch(0.1468 0.0086 285.3); /* cor escura medida ou derivada */
+  --marca-fundo: oklch(0.9590 0.0196 87.5); /* cor clara dominante */
+  --marca-acento: oklch(0.6116 0.0620 59.4); /* segundo tom cromático */
+  --marca-acento-suave: oklch(0.9590 0.0196 87.5); /* tom claro cromático */
+  --marca-texto: oklch(0.2700 0.0300 39.0); /* neutro derivado do matiz da marca */
+  --marca-borda: oklch(0.8700 0.0246 87.5); /* neutro derivado do matiz do fundo */
+  --marca-whatsapp: oklch(0.5192 0.113 160.3); /* verde de conversão (constante, não vem da marca) */
+}

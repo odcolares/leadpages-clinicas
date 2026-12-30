@@ -3,30 +3,29 @@ import styles from "./suahora-unha-manaus.module.css";
 
 export function Servicos() {
   return (
-    <section className={`${styles.secao} ${styles.secaoAlternada}`} id="servicos" aria-labelledby="servicos-titulo">
+    <section className={`${styles.secao} ${styles.secaoAlternada}`} id="servicos" aria-label="Serviços oferecidos">
       <div className={styles.container}>
         <div className={styles.cabecalhoSecao}>
           <div>
-            <span className={styles.eyebrow}>O que você pode procurar por aqui</span>
+            <span className={styles.eyebrow}>Atendimento sem hora marcada</span>
             <h2 className={styles.tituloSecao} id="servicos-titulo">
-              Cuidados para cada momento
+              O que você encontra por aqui
             </h2>
             <p className={styles.leading}>
-              Um guia de serviços para você conversar diretamente com a equipe e montar sua
-              experiência.
+              Reunimos áreas citadas na bio do Instagram e no nome da ficha do Google, com a fonte
+              indicada em cada card.
             </p>
           </div>
           <div className={styles.selos}>
             <span className={`${styles.selo} ${styles.seloDemo}`}>
-              Lista ilustrativa para a demo — confirme os serviços com o salão
+              Valores e disponibilidade no dia: confirme pelo WhatsApp
             </span>
           </div>
         </div>
 
         {cliente.servicos.length === 0 ? (
           <p className={styles.listaVazia}>
-            A lista de serviços ainda não foi informada. Fale com o salão pelo WhatsApp para
-            saber o que está disponível.
+            Consulte as áreas de atendimento diretamente com o salão pelo WhatsApp.
           </p>
         ) : (
           <div className={styles.gradeServicos}>

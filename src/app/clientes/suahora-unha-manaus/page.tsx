@@ -1,5 +1,6 @@
 import { Cabecalho } from "./cabecalho";
 import { Contato } from "./contato";
+import { Destaques } from "./destaques";
 import { Faq } from "./faq";
 import { Galeria } from "./galeria";
 import { Hero } from "./hero";
@@ -13,6 +14,7 @@ export default function SuaHoraUnhaPage() {
       <Cabecalho />
       <main id="conteudo" tabIndex={-1}>
         <Hero />
+        <Destaques />
         <Galeria />
         <Servicos />
         <Prova />

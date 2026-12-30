@@ -1,0 +1,12 @@
+/* Tokens derivados da identidade real de @portasdabeleza — validar contraste WCAG AA antes de usar */
+/* Copiar para a classe .root do CSS Module do cliente (não usar :root global) */
+.root {
+  --marca-primaria: oklch(0.2304 0.0887 21.1); /* cor dominante cromática */
+  --marca-profunda: oklch(0.1200 0.0887 21.1); /* cor escura medida ou derivada */
+  --marca-fundo: oklch(0.9208 0.0223 74.1); /* cor clara dominante */
+  --marca-acento: oklch(0.8149 0.1105 78.9); /* segundo tom cromático */
+  --marca-acento-suave: oklch(0.8149 0.1105 78.9); /* tom claro cromático */
+  --marca-texto: oklch(0.2700 0.0300 21.1); /* neutro derivado do matiz da marca */
+  --marca-borda: oklch(0.8700 0.0250 74.1); /* neutro derivado do matiz do fundo */
+  --marca-whatsapp: oklch(0.5192 0.113 160.3); /* verde de conversão (constante, não vem da marca) */
+}

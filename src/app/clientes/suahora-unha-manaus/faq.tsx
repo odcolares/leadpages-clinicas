@@ -5,7 +5,7 @@ export function Faq() {
   return (
     <section className={`${styles.secao} ${styles.secaoAlternada}`} id="duvidas" aria-labelledby="duvidas-titulo">
       <div className={styles.container}>
-        <span className={styles.eyebrow}>Antes de agendar</span>
+        <span className={styles.eyebrow}>Antes de vir</span>
         <h2 className={styles.tituloSecao} id="duvidas-titulo">
           Perguntas frequentes
         </h2>

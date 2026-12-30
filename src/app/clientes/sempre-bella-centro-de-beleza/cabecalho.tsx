@@ -7,7 +7,7 @@ export function Cabecalho() {
   return (
     <header className={styles.cabecalho}>
       <div className={`${styles.container} ${styles.cabecalhoInner}`}>
-        <a className={styles.marca} href="#topo" aria-label={`${cliente.nome} — início`}>
+        <a className={styles.marca} href="#topo">
           <span className={styles.logoBadge}>
             <Image
               className={styles.logo}
@@ -24,6 +24,7 @@ export function Cabecalho() {
         </a>
 
         <nav className={styles.navegacao} aria-label="Navegação principal">
+          <a href="#destaques">Destaques</a>
           <a href="#galeria">Trabalhos</a>
           <a href="#servicos">Serviços</a>
           <a href="#avaliacao">Avaliação</a>

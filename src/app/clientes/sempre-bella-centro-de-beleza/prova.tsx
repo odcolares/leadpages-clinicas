@@ -5,15 +5,15 @@ import styles from "./sempre-bella.module.css";
 const passos = [
   {
     titulo: "Escolha o que precisa",
-    texto: "Veja as opções de cuidado e decida o que combina com o seu momento.",
+    texto: "Veja as áreas citadas nos destaques oficiais do Instagram e nos temas de avaliações do Google.",
   },
   {
     titulo: "Fale direto pelo WhatsApp",
-    texto: `Envie uma mensagem para ${cliente.telefone} ou ligue para combinar o horário.`,
+    texto: `Envie uma mensagem para ${cliente.telefone} ou ligue para combinar o serviço, o valor e o horário.`,
   },
   {
     titulo: "Confirme e venha",
-    texto: `Estamos na ${cliente.endereco}. Abra o mapa para traçar a rota.`,
+    texto: `Estamos na ${cliente.endereco}. Abra o mapa oficial para traçar a rota.`,
   },
 ];
 
@@ -29,13 +29,15 @@ export function Prova() {
         <div className={styles.provaGrade}>
           <div className={styles.cartaoAvaliacao}>
             <span className={styles.notaGrande}>{cliente.nota}</span>
-            <span className={styles.estrelas} aria-label="Avaliação 4,5 de 5 estrelas">
+            <span className={styles.estrelas} aria-label={`Avaliação ${cliente.nota} de 5 estrelas`}>
               ★★★★☆
             </span>
             <p className={styles.avaliacoesTotal}>{cliente.avaliacoes} avaliações no Google</p>
             <p className={styles.fonteAvaliacao}>
-              Dado capturado do perfil público do estabelecimento. No Instagram:{" "}
-              {cliente.seguidoresInstagram} seguidores e {cliente.totalPostsInstagram} publicações.
+              Nota e total conforme o CSV da base ({cliente.nota} e {cliente.avaliacoes} avaliações),
+              coincidentes com a ficha do Google Maps consultada ao vivo em 29/12/2026 (4,5 e 139
+              avaliações). No Instagram, em 29/12/2026: {cliente.seguidoresInstagram} seguidores na
+              meta do perfil (56,9 mil no cabeçalho) e {cliente.totalPostsInstagram} publicações.
             </p>
             <div className={styles.selos}>
               <a

@@ -14,6 +14,16 @@ export interface FotoInstagram {
   readonly alt: string;
   readonly largura: number;
   readonly altura: number;
+  readonly url?: string;
+}
+
+export interface DestaqueInstagram {
+  readonly titulo: string;
+  readonly url: string;
+  readonly src: string;
+  readonly alt: string;
+  readonly largura: number;
+  readonly altura: number;
 }
 
 export interface ClienteDemo {
@@ -23,6 +33,8 @@ export interface ClienteDemo {
   readonly telefone: string;
   readonly telefoneE164: string;
   readonly endereco: string;
+  readonly enderecoNota: string;
+  readonly horarioResumo: string;
   readonly bairro: string;
   readonly bairroInstagram: string;
   readonly cidade: string;
@@ -34,6 +46,7 @@ export interface ClienteDemo {
   readonly logo: FotoInstagram;
   readonly fotoHero: FotoInstagram;
   readonly galeria: readonly FotoInstagram[];
+  readonly destaques: readonly DestaqueInstagram[];
   readonly instagramUrl: string;
   readonly instagramHandle: string;
   readonly facebookUrl: string | null;
@@ -61,16 +74,24 @@ export const cliente: ClienteDemo = {
   nomeCurto: "Sua Hora Unha",
   categoria: "Salão de beleza",
   telefone: "(92) 98421-2777",
-  telefoneE164: "5592984212777",
+  telefoneE164: "+5592984212777",
   endereco: "Centro Comercial Premium Center - Av. João Valério, 250 - Sala 07 - São Geraldo, Manaus - AM, 69053-358",
+  enderecoNota:
+    "Endereço idêntico ao CSV e à ficha do Google Maps (Av. João Valério, 250 - Sala 07, São Geraldo, CEP 69053-358). O bairro São Geraldo vem do CSV/Maps; a bio não cita bairro.",
+  horarioResumo:
+    "Segunda a sábado, das 9h às 18h30; domingo fechado (ficha do Google Maps consultada em 29/12/2026). Em feriados, confirme pelo WhatsApp.",
   bairro: "São Geraldo",
   bairroInstagram: "São Geraldo",
   cidade: "Manaus - AM",
-  nota: "4,5",
+  nota: "5",
   avaliacoes: 87,
-  seguidoresInstagram: "1,296",
-  totalPostsInstagram: "285",
-  bioInstagram: "📍Bem-vindos à SUA HORA UNHA MANAUS\n@suahoraunhafranquias\n⏰Unhas & ESCOVA SEM HORA MARCADA\n🧼Kit descartável – esterilização em autoclave",
+  seguidoresInstagram: "1.297",
+  totalPostsInstagram: "289",
+  bioInstagram:
+    "📍Bem-vindos à SUA HORA UNHA MANAUS" +
+    "\n@suahoraunhafranquias" +
+    "\n⏰Unhas & ESCOVA SEM HORA MARCADA" +
+    "\n🧼Kit descartável – esterilização em autoclave",
   logo: {
     src: `${prefixo}/logo.jpg`,
     alt: "Logo da Sua Hora Unha Manaus",
@@ -79,106 +100,135 @@ export const cliente: ClienteDemo = {
   },
   fotoHero: {
     src: `${prefixo}/post-01.jpg`,
-    alt: "Produção de unhas publicada pela Sua Hora Unha Manaus no Instagram",
+    alt: "Foto publicada pela Sua Hora Unha Manaus no Instagram",
     largura: 512,
     altura: 640,
+    url: "https://www.instagram.com/suahoraunhamanaus/p/DZIHayrxqzV/",
   },
   galeria: [
     {
       src: `${prefixo}/post-01.jpg`,
-      alt: "Post da Sua Hora Unha Manaus com produção de unhas",
+      alt: "Foto publicada pela Sua Hora Unha Manaus no Instagram",
       largura: 512,
       altura: 640,
+      url: "https://www.instagram.com/suahoraunhamanaus/p/DZIHayrxqzV/",
     },
     {
       src: `${prefixo}/post-02.jpg`,
-      alt: "Video by Sua Hora Unha Manaus on December 26, 2026. Pode ser uma imagem de texto.",
+      alt: "Vídeo publicado pela Sua Hora Unha Manaus no Instagram",
       largura: 356,
       altura: 640,
+      url: "https://www.instagram.com/suahoraunhamanaus/reel/DhasycDBJ79/",
     },
     {
       src: `${prefixo}/post-03.jpg`,
-      alt: "Video by Sua Hora Unha Manaus on December 25, 2026. Pode ser uma imagem de uma ou mais pessoas, tranças, cabelo loiro, cabelos longos e texto.",
+      alt: "Vídeo publicado pela Sua Hora Unha Manaus no Instagram",
       largura: 360,
       altura: 640,
+      url: "https://www.instagram.com/suahoraunhamanaus/reel/DhYZkIlBfR7/",
     },
     {
       src: `${prefixo}/post-04.jpg`,
-      alt: "Photo by Sua Hora Unha Manaus on December 24, 2026. Pode ser uma imagem de texto.",
+      alt: "Foto publicada pela Sua Hora Unha Manaus no Instagram",
       largura: 512,
       altura: 640,
+      url: "https://www.instagram.com/suahoraunhamanaus/p/DhVhdypxEoP/",
     },
     {
       src: `${prefixo}/post-05.jpg`,
-      alt: "Photo by Sua Hora Unha Manaus on December 24, 2026. Pode ser uma imagem de pôster e texto.",
+      alt: "Foto publicada pela Sua Hora Unha Manaus no Instagram",
       largura: 512,
       altura: 640,
+      url: "https://www.instagram.com/suahoraunhamanaus/p/DhVb7NERSix/",
     },
     {
       src: `${prefixo}/post-06.jpg`,
-      alt: "Photo by Sua Hora Unha Manaus on December 23, 2026. Pode ser uma imagem de champanhe, vodca, camisa, bolo e texto.",
+      alt: "Foto publicada pela Sua Hora Unha Manaus no Instagram",
       largura: 558,
       altura: 640,
+      url: "https://www.instagram.com/suahoraunhamanaus/p/DhSzuX4xFkl/",
     },
     {
       src: `${prefixo}/post-07.jpg`,
-      alt: "Video by Sua Hora Unha Manaus on December 21, 2026. Pode ser uma imagem de uma ou mais pessoas, cabelo loiro e texto.",
+      alt: "Vídeo publicado pela Sua Hora Unha Manaus no Instagram",
       largura: 360,
       altura: 640,
+      url: "https://www.instagram.com/suahoraunhamanaus/reel/DhOywz8zgY_/",
+    },
+  ],
+  destaques: [
+    {
+      titulo: "Parceiros",
+      url: "https://www.instagram.com/stories/highlights/18473849827142825/?hl=pt-br",
+      src: "/images/suahoraunhamanaus/destaque-01.jpg",
+      alt: "Destaque Parceiros do Sua Hora Unha Manaus no Instagram",
+      largura: 150,
+      altura: 150,
+    },
+    {
+      titulo: "Produtos",
+      url: "https://www.instagram.com/stories/highlights/18120053191649102/?hl=pt-br",
+      src: "/images/suahoraunhamanaus/destaque-02.jpg",
+      alt: "Destaque Produtos do Sua Hora Unha Manaus no Instagram",
+      largura: 150,
+      altura: 150,
+    },
+    {
+      titulo: "Sobre nós",
+      url: "https://www.instagram.com/stories/highlights/18133157440555648/?hl=pt-br",
+      src: "/images/suahoraunhamanaus/destaque-03.jpg",
+      alt: "Destaque Sobre nós do Sua Hora Unha Manaus no Instagram",
+      largura: 150,
+      altura: 150,
+    },
+    {
+      titulo: "Biossegurança",
+      url: "https://www.instagram.com/stories/highlights/18077710010549798/?hl=pt-br",
+      src: "/images/suahoraunhamanaus/destaque-04.jpg",
+      alt: "Destaque Biossegurança do Sua Hora Unha Manaus no Instagram",
+      largura: 150,
+      altura: 150,
     },
   ],
   instagramUrl: "https://www.instagram.com/suahoraunhamanaus",
   instagramHandle: "@suahoraunhamanaus",
   facebookUrl: null,
   whatsappMensagem:
-    "Olá! Vi a página da Sua Hora Unha Manaus e gostaria de agendar um horário.",
+    "Olá! Vim pelo site da Sua Hora Unha Manaus e gostaria de tirar uma dúvida sobre o atendimento sem hora marcada.",
   servicos: [
     {
-      titulo: "Unhas Decoradas",
-      descricao: "Designs personalizados com esmaltação de alta durabilidade e tendências atuais.",
-      categoria: "Unhas",
+      titulo: "Unhas (sem hora marcada)",
+      descricao:
+        "A bio do Instagram informa 'Unhas & ESCOVA SEM HORA MARCADA' e o nome da ficha do Google é 'Sua Hora Unha Manaus - UNHAS E ESCOVA SEM HORA MARCADA'. Os chips de avaliações públicas do Google citam 'manicure' (2 menções) e 'pés' (2 menções). Tipos de esmaltação, alongamento, valores e tempo de espera no dia devem ser confirmados no local ou pelo WhatsApp.",
+      categoria: "Bio e nome no Google",
     },
     {
-      titulo: "Escova & Finalização",
-      descricao: "Escova portuguesa ou americana com finalização conforme sua preferência.",
-      categoria: "Finalização",
-    },
-    {
-      titulo: "Tratamento de Cutículas",
-      descricao: "Higienização e cuidado com as cutículas para unhas sempre saudáveis.",
-      categoria: "Cuidado",
-    },
-    {
-      titulo: "Laminação de Cílios",
-      descricao: "Procedimento de lifting e tintura para cílios mais curvados e definidos.",
-      categoria: "Cílios",
-    },
-    {
-      titulo: "Hidratação Capilar",
-      descricao: "Tratamento de nutrição e reconstrução para todos os tipos de cabelo.",
-      categoria: "Cabelos",
+      titulo: "Escova (sem hora marcada)",
+      descricao:
+        "Tema citado na bio ('Unhas & ESCOVA SEM HORA MARCADA') e no nome da ficha do Google ('UNHAS E ESCOVA SEM HORA MARCADA'). Tipos de escova, produtos utilizados e valores devem ser confirmados diretamente com a equipe.",
+      categoria: "Bio e nome no Google",
     },
   ],
   perguntas: [
     {
-      pergunta: "Como faço para agendar um horário?",
+      pergunta: "Como funciona o atendimento sem hora marcada?",
       resposta:
-        "Basta tocar no botão de WhatsApp ou ligar para (92) 98421-2777. Nossa equipe responde pelo contato direto para combinar o melhor horário.",
+        "A bio do Instagram informa 'Unhas & ESCOVA SEM HORA MARCADA' e o nome da ficha do Google Maps é 'Sua Hora Unha Manaus - UNHAS E ESCOVA SEM HORA MARCADA'. Compareça durante o horário de funcionamento (segunda a sábado, das 9h às 18h30, domingo fechado) e tire dúvidas sobre o fluxo do dia, filas ou feriados pelo WhatsApp (92) 98421-2777.",
     },
     {
       pergunta: "Onde fica a Sua Hora Unha Manaus?",
       resposta:
-        "Estamos no Centro Comercial Premium Center, Av. João Valério, 250 - Sala 07, São Geraldo, Manaus - AM (CEP 69053-358). Toque em 'Ver no mapa' para abrir a rota.",
+        "No Centro Comercial Premium Center, Av. João Valério, 250 - Sala 07, São Geraldo, Manaus - AM (CEP 69053-358) — endereço idêntico no CSV e na ficha do Google Maps. A bio do Instagram não cita bairro. Use o mapa oficial (por CID) para traçar a rota.",
     },
     {
       pergunta: "Os materiais são descartáveis?",
       resposta:
-        "Sim, utilizamos kit descartável para cada cliente, incluindo lixas, ponteiras e aventais, garantindo biossegurança total.",
+        "A bio do Instagram afirma, literalmente: 'Kit descartável – esterilização em autoclave'. O destaque 'Biossegurança' também existe no perfil oficial. Para detalhes do protocolo no dia da visita, fale com a equipe pelo WhatsApp.",
     },
     {
-      pergunta: "Preciso de hora marcada?",
+      pergunta: "Como a página trata a nota no Google?",
       resposta:
-        "Não, o negócio funciona com 'unhas e escova sem hora marcada'. Basta comparecer ao salão durante o horário de atendimento.",
+        "O CSV da base registra nota 5 e 87 avaliações. A ficha do Google Maps consultada ao vivo em 29/12/2026 exibia 5,0 e 86 avaliações. Mantemos a nota do CSV na página e informamos a leitura ao vivo, para não sobrescrever o dado da base com uma captura posterior.",
     },
   ],
   anoReferencia: 2026,
@@ -187,5 +237,6 @@ export const cliente: ClienteDemo = {
 export const linksDoCliente = {
   whatsapp: criarLinkWhatsApp(cliente.telefoneE164, cliente.whatsappMensagem),
   telefone: criarLinkTelefone(cliente.telefoneE164),
-  mapas: criarLinkMapas(`${cliente.nome} - ${cliente.endereco}`),
-};
+  mapas: "https://www.google.com/maps?cid=13470828203888933478",
+  instagram: cliente.instagramUrl,
+} as const;

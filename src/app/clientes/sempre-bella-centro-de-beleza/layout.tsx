@@ -20,13 +20,28 @@ const corpo = DM_Sans({
 export const metadata: Metadata = {
   title: "Sempre Bella Centro de Beleza | Salão de beleza em Manaus - AM",
   description:
-    "Sempre Bella Centro de Beleza na R. Rio Mar, 136, Vieiralves, Manaus - AM. Conforto, segurança e os melhores profissionais da cidade. Avaliação 4,5 com 139 avaliações. Agende pelo WhatsApp (92) 98436-0907.",
+    "Sempre Bella Centro de Beleza na R. Rio Mar, 136 (Nossa Sra. das Graças / Vieiralves), Manaus - AM. Nota 4,5 com 139 avaliações no Google. Agende pelo WhatsApp (92) 98436-0907.",
   openGraph: {
     title: "Sempre Bella Centro de Beleza | Manaus - AM",
     description:
-      "Salão de beleza em Nossa Sra. das Graças, Manaus. Avaliação 4,5 no Google com 139 avaliações.",
+      "Salão de beleza na R. Rio Mar, 136, Manaus. Nota 4,5 no Google com 139 avaliações. Agende pelo WhatsApp.",
     locale: "pt_BR",
     type: "website",
+    images: [
+      {
+        url: "/images/sempre-bella/post-03.jpg",
+        width: 640,
+        height: 640,
+        alt: "Foto publicada pela Sempre Bella Centro de Beleza no Instagram",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sempre Bella Centro de Beleza | Manaus - AM",
+    description:
+      "Salão de beleza na R. Rio Mar, 136, Manaus. Nota 4,5 no Google com 139 avaliações. Agende pelo WhatsApp.",
+    images: ["/images/sempre-bella/post-03.jpg"],
   },
 };
 

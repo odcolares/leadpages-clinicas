@@ -1,0 +1,749 @@
+{
+  "coletadoEm": "2026-12-27T21:44:41.657596+00:00",
+  "fonte": "https://www.instagram.com/portasdabeleza/?hl=pt-br",
+  "perfil": {
+    "handle": "portasdabeleza",
+    "nomeExibicao": "Salão de Beleza | Manaus",
+    "url": "https://www.instagram.com/portasdabeleza",
+    "bio": "Nós amamos cuidar de você! \n📍 DMALL / Pátio Gourmet-Djalma Batista\n⭐️5 estrelas avaliação Google\n⏰ Seg à Sab - 8h às 19:30h\n🗓 Agende pelo Link ↙️",
+    "metricas": {
+      "seguidores": "5,949",
+      "seguindo": "2,558",
+      "posts": "563"
+    }
+  },
+  "caminhoAssets": "public/images/portas-da-beleza",
+  "assets": [
+    {
+      "arquivo": "public/images/portas-da-beleza/logo.jpg",
+      "tipo": "logo"
+    },
+    {
+      "arquivo": "public/images/portas-da-beleza/post-01.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/portas-da-beleza/post-02.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/portas-da-beleza/post-03.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/portas-da-beleza/post-04.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/portas-da-beleza/post-05.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/portas-da-beleza/post-06.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/portas-da-beleza/post-07.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/portas-da-beleza/destaque-01.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/portas-da-beleza/destaque-02.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/portas-da-beleza/destaque-03.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/portas-da-beleza/destaque-04.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/portas-da-beleza/destaque-05.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/portas-da-beleza/destaque-06.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/portas-da-beleza/destaque-07.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/portas-da-beleza/destaque-08.jpg",
+      "tipo": "destaque"
+    }
+  ],
+  "logo": {
+    "arquivo": "logo.jpg",
+    "largura": 150,
+    "altura": 150
+  },
+  "posts": [
+    {
+      "alt": "Video by Salão de Beleza | Manaus on December 03, 2026. Pode ser uma imagem de vitrine, tabuleta, ao ar livre e texto.",
+      "largura": 640,
+      "altura": 360,
+      "autor": "Salão de Beleza | Manaus",
+      "proprio": true,
+      "arquivo": "post-01.jpg"
+    },
+    {
+      "alt": "Video by Salão de Beleza | Manaus on November 09, 2026. Pode ser uma imagem de produto para cabelos, pia, cartucho, hidratante para as mãos, brownie e texto.",
+      "largura": 360,
+      "altura": 640,
+      "autor": "Salão de Beleza | Manaus",
+      "proprio": true,
+      "arquivo": "post-02.jpg"
+    },
+    {
+      "alt": "Video by Salão de Beleza | Manaus on October 06, 2026. Pode ser uma imagem de uma ou mais pessoas e pelo.",
+      "largura": 360,
+      "altura": 640,
+      "autor": "Salão de Beleza | Manaus",
+      "proprio": true,
+      "arquivo": "post-03.jpg"
+    },
+    {
+      "alt": "Photo by Salão de Beleza | Manaus on December 22, 2026. Pode ser uma imagem de texto.",
+      "largura": 480,
+      "altura": 640,
+      "autor": "Salão de Beleza | Manaus",
+      "proprio": true,
+      "arquivo": "post-04.jpg"
+    },
+    {
+      "alt": "Photo by Salão de Beleza | Manaus on December 10, 2026. Pode ser uma imagem de uma ou mais pessoas, cabelo loiro, cabelos longos, camisa e texto.",
+      "largura": 529,
+      "altura": 640,
+      "autor": "Salão de Beleza | Manaus",
+      "proprio": true,
+      "arquivo": "post-05.jpg"
+    },
+    {
+      "alt": "Photo by Salão de Beleza | Manaus on December 10, 2026. Pode ser uma imagem de uma ou mais pessoas, unhas das mãos e texto.",
+      "largura": 640,
+      "altura": 607,
+      "autor": "Salão de Beleza | Manaus",
+      "proprio": true,
+      "arquivo": "post-06.jpg"
+    },
+    {
+      "alt": "Video by Salão de Beleza | Manaus on December 07, 2026. Pode ser uma imagem de bolo e texto.",
+      "largura": 360,
+      "altura": 640,
+      "autor": "Salão de Beleza | Manaus",
+      "proprio": true,
+      "arquivo": "post-07.jpg"
+    }
+  ],
+  "destaques": [
+    {
+      "titulo": "Unhas",
+      "url": "https://www.instagram.com/stories/highlights/18133993201129637/?hl=pt-br",
+      "arquivo": "destaque-01.jpg",
+      "alt": "Foto do story no destaque de portasdabeleza",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Pacotes",
+      "url": "https://www.instagram.com/stories/highlights/17870277526922227/?hl=pt-br",
+      "arquivo": "destaque-02.jpg",
+      "alt": "Foto do story no destaque de portasdabeleza",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Bastidores",
+      "url": "https://www.instagram.com/stories/highlights/17870086274390194/?hl=pt-br",
+      "arquivo": "destaque-03.jpg",
+      "alt": "Foto do story no destaque de portasdabeleza",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "6 Anos",
+      "url": "https://www.instagram.com/stories/highlights/18123286193588330/?hl=pt-br",
+      "arquivo": "destaque-04.jpg",
+      "alt": "Foto do story no destaque de portasdabeleza",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Produções",
+      "url": "https://www.instagram.com/stories/highlights/18051360490248749/?hl=pt-br",
+      "arquivo": "destaque-05.jpg",
+      "alt": "Foto do story no destaque de portasdabeleza",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Cachos",
+      "url": "https://www.instagram.com/stories/highlights/17994264403433520/?hl=pt-br",
+      "arquivo": "destaque-06.jpg",
+      "alt": "Foto do story no destaque de portasdabeleza",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Cabelos",
+      "url": "https://www.instagram.com/stories/highlights/18022086785031285/?hl=pt-br",
+      "arquivo": "destaque-07.jpg",
+      "alt": "Foto do story no destaque de portasdabeleza",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Feedback",
+      "url": "https://www.instagram.com/stories/highlights/17890758377206150/?hl=pt-br",
+      "arquivo": "destaque-08.jpg",
+      "alt": "Foto do story no destaque de portasdabeleza",
+      "largura": 150,
+      "altura": 150
+    }
+  ],
+  "paletaLogo": [
+    {
+      "hex": "#fefefd",
+      "area": 0.2052,
+      "oklch": [
+        0.9967,
+        0.0013,
+        106.4
+      ],
+      "css": "oklch(0.9967 0.0013 106.4)"
+    },
+    {
+      "hex": "#3d0209",
+      "area": 0.4624,
+      "oklch": [
+        0.2304,
+        0.0887,
+        21.1
+      ],
+      "css": "oklch(0.2304 0.0887 21.1)"
+    },
+    {
+      "hex": "#e9ba6c",
+      "area": 0.0892,
+      "oklch": [
+        0.8149,
+        0.1105,
+        78.9
+      ],
+      "css": "oklch(0.8149 0.1105 78.9)"
+    },
+    {
+      "hex": "#d49f53",
+      "area": 0.0884,
+      "oklch": [
+        0.7375,
+        0.1127,
+        74.3
+      ],
+      "css": "oklch(0.7375 0.1127 74.3)"
+    },
+    {
+      "hex": "#600510",
+      "area": 0.0705,
+      "oklch": [
+        0.3124,
+        0.1207,
+        23.2
+      ],
+      "css": "oklch(0.3124 0.1207 23.2)"
+    },
+    {
+      "hex": "#895121",
+      "area": 0.0637,
+      "oklch": [
+        0.4908,
+        0.0971,
+        57.9
+      ],
+      "css": "oklch(0.4908 0.0971 57.9)"
+    },
+    {
+      "hex": "#fbebc9",
+      "area": 0.0206,
+      "oklch": [
+        0.9442,
+        0.0477,
+        85.8
+      ],
+      "css": "oklch(0.9442 0.0477 85.8)"
+    }
+  ],
+  "paletaPosts": [
+    [
+      {
+        "hex": "#283131",
+        "area": 0.1177,
+        "oklch": [
+          0.3047,
+          0.0123,
+          196.5
+        ],
+        "css": "oklch(0.3047 0.0123 196.5)"
+      },
+      {
+        "hex": "#80969d",
+        "area": 0.112,
+        "oklch": [
+          0.6583,
+          0.0271,
+          219.0
+        ],
+        "css": "oklch(0.6583 0.0271 219.0)"
+      },
+      {
+        "hex": "#475b5a",
+        "area": 0.1468,
+        "oklch": [
+          0.4543,
+          0.0245,
+          192.5
+        ],
+        "css": "oklch(0.4543 0.0245 192.5)"
+      },
+      {
+        "hex": "#584046",
+        "area": 0.0932,
+        "oklch": [
+          0.3999,
+          0.0346,
+          2.2
+        ],
+        "css": "oklch(0.3999 0.0346 2.2)"
+      },
+      {
+        "hex": "#a7abac",
+        "area": 0.0885,
+        "oklch": [
+          0.7383,
+          0.0048,
+          214.3
+        ],
+        "css": "oklch(0.7383 0.0048 214.3)"
+      },
+      {
+        "hex": "#6a6f62",
+        "area": 0.0845,
+        "oklch": [
+          0.5334,
+          0.0207,
+          124.3
+        ],
+        "css": "oklch(0.5334 0.0207 124.3)"
+      },
+      {
+        "hex": "#e7e3e0",
+        "area": 0.0825,
+        "oklch": [
+          0.9181,
+          0.006,
+          59.6
+        ],
+        "css": "oklch(0.9181 0.0060 59.6)"
+      },
+      {
+        "hex": "#decdbb",
+        "area": 0.0805,
+        "oklch": [
+          0.8574,
+          0.031,
+          69.0
+        ],
+        "css": "oklch(0.8574 0.0310 69.0)"
+      }
+    ],
+    [
+      {
+        "hex": "#6f6963",
+        "area": 0.1991,
+        "oklch": [
+          0.5244,
+          0.012,
+          67.6
+        ],
+        "css": "oklch(0.5244 0.0120 67.6)"
+      },
+      {
+        "hex": "#c1c3c0",
+        "area": 0.099,
+        "oklch": [
+          0.8147,
+          0.0047,
+          134.9
+        ],
+        "css": "oklch(0.8147 0.0047 134.9)"
+      },
+      {
+        "hex": "#baa89b",
+        "area": 0.0988,
+        "oklch": [
+          0.7434,
+          0.0279,
+          58.1
+        ],
+        "css": "oklch(0.7434 0.0279 58.1)"
+      },
+      {
+        "hex": "#3b3638",
+        "area": 0.0975,
+        "oklch": [
+          0.3388,
+          0.0078,
+          351.3
+        ],
+        "css": "oklch(0.3388 0.0078 351.3)"
+      },
+      {
+        "hex": "#a38570",
+        "area": 0.1366,
+        "oklch": [
+          0.6392,
+          0.0477,
+          56.7
+        ],
+        "css": "oklch(0.6392 0.0477 56.7)"
+      },
+      {
+        "hex": "#9ba1a0",
+        "area": 0.0862,
+        "oklch": [
+          0.7038,
+          0.007,
+          185.2
+        ],
+        "css": "oklch(0.7038 0.0070 185.2)"
+      },
+      {
+        "hex": "#ecc4a8",
+        "area": 0.0804,
+        "oklch": [
+          0.8479,
+          0.0593,
+          56.8
+        ],
+        "css": "oklch(0.8479 0.0593 56.8)"
+      },
+      {
+        "hex": "#f2ddc9",
+        "area": 0.0751,
+        "oklch": [
+          0.9093,
+          0.0354,
+          66.0
+        ],
+        "css": "oklch(0.9093 0.0354 66.0)"
+      }
+    ],
+    [
+      {
+        "hex": "#624849",
+        "area": 0.1417,
+        "oklch": [
+          0.43,
+          0.0357,
+          16.1
+        ],
+        "css": "oklch(0.4300 0.0357 16.1)"
+      },
+      {
+        "hex": "#706f6e",
+        "area": 0.1198,
+        "oklch": [
+          0.5423,
+          0.002,
+          67.8
+        ],
+        "css": "oklch(0.5423 0.0020 67.8)"
+      },
+      {
+        "hex": "#361f2b",
+        "area": 0.1004,
+        "oklch": [
+          0.2739,
+          0.0405,
+          347.5
+        ],
+        "css": "oklch(0.2739 0.0405 347.5)"
+      },
+      {
+        "hex": "#967278",
+        "area": 0.0984,
+        "oklch": [
+          0.5894,
+          0.0461,
+          7.4
+        ],
+        "css": "oklch(0.5894 0.0461 7.4)"
+      },
+      {
+        "hex": "#c1a190",
+        "area": 0.1407,
+        "oklch": [
+          0.7331,
+          0.045,
+          49.6
+        ],
+        "css": "oklch(0.7331 0.0450 49.6)"
+      },
+      {
+        "hex": "#868f8d",
+        "area": 0.0865,
+        "oklch": [
+          0.642,
+          0.0109,
+          181.2
+        ],
+        "css": "oklch(0.6420 0.0109 181.2)"
+      },
+      {
+        "hex": "#d3cdbd",
+        "area": 0.0805,
+        "oklch": [
+          0.8487,
+          0.0227,
+          89.8
+        ],
+        "css": "oklch(0.8487 0.0227 89.8)"
+      },
+      {
+        "hex": "#f0e8d7",
+        "area": 0.0705,
+        "oklch": [
+          0.9327,
+          0.0242,
+          85.8
+        ],
+        "css": "oklch(0.9327 0.0242 85.8)"
+      }
+    ]
+  ],
+  "paletaCombinada": [
+    {
+      "hex": "#3d0209",
+      "area": 0.1156,
+      "oklch": [
+        0.2304,
+        0.0887,
+        21.1
+      ],
+      "css": "oklch(0.2304 0.0887 21.1)"
+    },
+    {
+      "hex": "#6e6c66",
+      "area": 0.1009,
+      "oklch": [
+        0.5312,
+        0.0095,
+        91.6
+      ],
+      "css": "oklch(0.5312 0.0095 91.6)"
+    },
+    {
+      "hex": "#322d31",
+      "area": 0.0789,
+      "oklch": [
+        0.304,
+        0.01,
+        332.5
+      ],
+      "css": "oklch(0.3040 0.0100 332.5)"
+    },
+    {
+      "hex": "#8a9799",
+      "area": 0.0712,
+      "oklch": [
+        0.6666,
+        0.0152,
+        207.9
+      ],
+      "css": "oklch(0.6666 0.0152 207.9)"
+    },
+    {
+      "hex": "#eee3d5",
+      "area": 0.0622,
+      "oklch": [
+        0.9208,
+        0.0223,
+        74.1
+      ],
+      "css": "oklch(0.9208 0.0223 74.1)"
+    },
+    {
+      "hex": "#bea495",
+      "area": 0.0599,
+      "oklch": [
+        0.7375,
+        0.0373,
+        51.8
+      ],
+      "css": "oklch(0.7375 0.0373 51.8)"
+    },
+    {
+      "hex": "#9e7d73",
+      "area": 0.0587,
+      "oklch": [
+        0.6185,
+        0.0439,
+        37.5
+      ],
+      "css": "oklch(0.6185 0.0439 37.5)"
+    },
+    {
+      "hex": "#5e4548",
+      "area": 0.0587,
+      "oklch": [
+        0.4185,
+        0.0347,
+        10.7
+      ],
+      "css": "oklch(0.4185 0.0347 10.7)"
+    },
+    {
+      "hex": "#fefefd",
+      "area": 0.0513,
+      "oklch": [
+        0.9967,
+        0.0013,
+        106.4
+      ],
+      "css": "oklch(0.9967 0.0013 106.4)"
+    },
+    {
+      "hex": "#c9c7bf",
+      "area": 0.0449,
+      "oklch": [
+        0.829,
+        0.0112,
+        95.2
+      ],
+      "css": "oklch(0.8290 0.0112 95.2)"
+    },
+    {
+      "hex": "#e5c9b2",
+      "area": 0.0402,
+      "oklch": [
+        0.8535,
+        0.0444,
+        61.6
+      ],
+      "css": "oklch(0.8535 0.0444 61.6)"
+    },
+    {
+      "hex": "#475b5a",
+      "area": 0.0367,
+      "oklch": [
+        0.4543,
+        0.0245,
+        192.5
+      ],
+      "css": "oklch(0.4543 0.0245 192.5)"
+    },
+    {
+      "hex": "#e9ba6c",
+      "area": 0.0223,
+      "oklch": [
+        0.8149,
+        0.1105,
+        78.9
+      ],
+      "css": "oklch(0.8149 0.1105 78.9)"
+    },
+    {
+      "hex": "#a7abac",
+      "area": 0.0221,
+      "oklch": [
+        0.7383,
+        0.0048,
+        214.3
+      ],
+      "css": "oklch(0.7383 0.0048 214.3)"
+    },
+    {
+      "hex": "#d49f53",
+      "area": 0.0221,
+      "oklch": [
+        0.7375,
+        0.1127,
+        74.3
+      ],
+      "css": "oklch(0.7375 0.1127 74.3)"
+    },
+    {
+      "hex": "#600510",
+      "area": 0.0176,
+      "oklch": [
+        0.3124,
+        0.1207,
+        23.2
+      ],
+      "css": "oklch(0.3124 0.1207 23.2)"
+    },
+    {
+      "hex": "#895121",
+      "area": 0.0159,
+      "oklch": [
+        0.4908,
+        0.0971,
+        57.9
+      ],
+      "css": "oklch(0.4908 0.0971 57.9)"
+    }
+  ],
+  "tokens": {
+    "--marca-primaria": {
+      "css": "oklch(0.2304 0.0887 21.1)",
+      "hex": "#3d0209",
+      "origem": "cor dominante cromática"
+    },
+    "--marca-profunda": {
+      "css": "oklch(0.1200 0.0887 21.1)",
+      "hex": "",
+      "origem": "cor escura medida ou derivada"
+    },
+    "--marca-fundo": {
+      "css": "oklch(0.9208 0.0223 74.1)",
+      "hex": "#eee3d5",
+      "origem": "cor clara dominante"
+    },
+    "--marca-acento": {
+      "css": "oklch(0.8149 0.1105 78.9)",
+      "hex": "#e9ba6c",
+      "origem": "segundo tom cromático"
+    },
+    "--marca-acento-suave": {
+      "css": "oklch(0.8149 0.1105 78.9)",
+      "hex": "#e9ba6c",
+      "origem": "tom claro cromático"
+    },
+    "--marca-texto": {
+      "css": "oklch(0.2700 0.0300 21.1)",
+      "hex": "",
+      "origem": "neutro derivado do matiz da marca"
+    },
+    "--marca-borda": {
+      "css": "oklch(0.8700 0.0250 74.1)",
+      "hex": "",
+      "origem": "neutro derivado do matiz do fundo"
+    },
+    "--marca-whatsapp": {
+      "css": "oklch(0.5192 0.113 160.3)",
+      "hex": "",
+      "origem": "verde de conversão (constante, não vem da marca)"
+    }
+  },
+  "avisos": [
+    "Contraste --marca-acento sobre fundo = 1.42:1 (< 4,5:1); use apenas em decoração ou escureça o tom antes de aplicar em texto."
+  ],
+  "nota": "Dados públicos para revisão humana. Não inventar preços, depoimentos nem serviços."
+}

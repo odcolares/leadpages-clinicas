@@ -1,0 +1,12 @@
+/* Tokens derivados da identidade real de @suahoraunhamanaus — validar contraste WCAG AA antes de usar */
+/* Copiar para a classe .root do CSS Module do cliente (não usar :root global) */
+.root {
+  --marca-primaria: oklch(0.4714 0.0801 193.6); /* cor dominante cromática */
+  --marca-profunda: oklch(0.0000 0.0000 0.0); /* cor escura medida ou derivada */
+  --marca-fundo: oklch(0.9856 0.0017 67.8); /* cor clara dominante */
+  --marca-acento: oklch(0.7682 0.0758 159.8); /* segundo tom cromático */
+  --marca-acento-suave: oklch(0.7682 0.0758 159.8); /* tom claro cromático */
+  --marca-texto: oklch(0.2700 0.0300 193.6); /* neutro derivado do matiz da marca */
+  --marca-borda: oklch(0.8700 0.0067 67.8); /* neutro derivado do matiz do fundo */
+  --marca-whatsapp: oklch(0.5192 0.113 160.3); /* verde de conversão (constante, não vem da marca) */
+}

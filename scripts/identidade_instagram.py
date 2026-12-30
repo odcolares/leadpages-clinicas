@@ -17,6 +17,7 @@ import subprocess
 import sys
 import urllib.parse
 import urllib.request
+import urllib.error
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -45,6 +46,7 @@ RAIZ = Path(__file__).resolve().parents[1]
 AGENT_BROWSER = shutil.which("agent-browser") or "agent-browser"
 MAX_BYTES_IMAGEM = 8 * 1024 * 1024
 MAX_POSTS = 12
+MAX_DESTAQUES = 8
 TIMEOUT_COMANDO = 90
 HEADERS = {
     "User-Agent": "Mozilla/5.0",
@@ -58,12 +60,24 @@ JS_COLETA = r"""
     idx, alt: i.alt || '', src: i.currentSrc || i.src || '',
     w: i.naturalWidth, h: i.naturalHeight
   }));
+  const destaques = [...document.querySelectorAll('a[href*="/stories/highlights/"]')].map((a) => {
+    const img = a.querySelector('img');
+    const spans = [...a.querySelectorAll('span')].map(s => (s.textContent || '').trim()).filter(Boolean);
+    const titulo = (spans[0] || img?.alt || '').replace(/^[\s|•·]+/, '').trim();
+    return {
+      titulo,
+      url: a.href || '',
+      cover: img?.currentSrc || img?.src || '',
+      alt: (img?.alt || titulo || '').replace(/^[\s|•·]+/, '').trim()
+    };
+  }).filter(d => d.url && d.cover);
   return JSON.stringify({
     title: document.title,
     ogImage: meta('og:image'),
     ogDescription: meta('og:description'),
     metaDescription: named('description'),
-    imgs
+    imgs,
+    destaques
   });
 })()
 """
@@ -187,6 +201,31 @@ def coletar_identidade(args: argparse.Namespace) -> dict:
         if indice <= 3:
             paleta_posts.append(cores_dominantes(str(destino)))
 
+    destaques_registrados: list[dict] = []
+    destaques_brutos = pagina.get("destaques") or []
+    for indice, destaque in enumerate(destaques_brutos[:MAX_DESTAQUES], start=1):
+        cover = destaque.get("cover") or ""
+        url_destaque = destaque.get("url") or ""
+        if not cover or not url_destaque:
+            continue
+        destino = pasta_assets / f"destaque-{indice:02d}.jpg"
+        try:
+            baixar_imagem(cover, destino)
+        except (ValueError, OSError, urllib.error.URLError):
+            continue
+        with Image.open(destino) as imagem_dest:
+            largura_dest, altura_dest = imagem_dest.size
+        registro = {
+            "titulo": (destaque.get("titulo") or f"Destaque {indice}").strip(),
+            "url": url_destaque,
+            "arquivo": f"destaque-{indice:02d}.jpg",
+            "alt": (destaque.get("alt") or destaque.get("titulo") or f"Destaque {indice}").strip(),
+            "largura": largura_dest,
+            "altura": altura_dest,
+        }
+        destaques_registrados.append(registro)
+        assets.append({"arquivo": caminho_relativo(destino, base_relativa), "tipo": "destaque"})
+
     paleta_logo = cores_dominantes(str(logo_destino))
     paleta = mesclar_paletas([paleta_logo] + paleta_posts)
     tokens = derivar_tokens(paleta)
@@ -206,6 +245,7 @@ def coletar_identidade(args: argparse.Namespace) -> dict:
         "assets": assets,
         "logo": {"arquivo": "logo.jpg", "largura": largura_logo, "altura": altura_logo},
         "posts": posts_registrados,
+        "destaques": destaques_registrados,
         "paletaLogo": paleta_logo,
         "paletaPosts": paleta_posts,
         "paletaCombinada": paleta,

@@ -1,0 +1,629 @@
+{
+  "coletadoEm": "2026-12-27T21:36:31.002915+00:00",
+  "fonte": "https://www.instagram.com/my443beauty/?hl=pt-br",
+  "perfil": {
+    "handle": "my443beauty",
+    "nomeExibicao": "SALÃO DE BELEZA | MY443 BEAUTY | MANAUS",
+    "url": "https://www.instagram.com/my443beauty",
+    "bio": "✨ O seu refúgio de beleza e bem-estar. Transformação, qualidade e experiência. \n🕒 Segunda à Sábado - 8h às 20h\n🔗 AGENDE PELO LINK 👇🏻",
+    "metricas": {
+      "seguidores": "5,147",
+      "seguindo": "2,039",
+      "posts": "582"
+    }
+  },
+  "caminhoAssets": "public/images/my-443-beauty-center",
+  "assets": [
+    {
+      "arquivo": "public/images/my-443-beauty-center/logo.jpg",
+      "tipo": "logo"
+    },
+    {
+      "arquivo": "public/images/my-443-beauty-center/post-01.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/my-443-beauty-center/post-02.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/my-443-beauty-center/post-03.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/my-443-beauty-center/post-04.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/my-443-beauty-center/post-05.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/my-443-beauty-center/post-06.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/my-443-beauty-center/post-07.jpg",
+      "tipo": "post"
+    },
+    {
+      "arquivo": "public/images/my-443-beauty-center/destaque-01.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/my-443-beauty-center/destaque-02.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/my-443-beauty-center/destaque-03.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/my-443-beauty-center/destaque-04.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/my-443-beauty-center/destaque-05.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/my-443-beauty-center/destaque-06.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/my-443-beauty-center/destaque-07.jpg",
+      "tipo": "destaque"
+    },
+    {
+      "arquivo": "public/images/my-443-beauty-center/destaque-08.jpg",
+      "tipo": "destaque"
+    }
+  ],
+  "logo": {
+    "arquivo": "logo.jpg",
+    "largura": 150,
+    "altura": 150
+  },
+  "posts": [
+    {
+      "alt": "Photo by SALÃO DE BELEZA | MY443 BEAUTY | MANAUS on June 16, 2025.",
+      "largura": 512,
+      "altura": 640,
+      "autor": "SALÃO DE BELEZA | MY443 BEAUTY | MANAUS",
+      "proprio": true,
+      "arquivo": "post-01.jpg"
+    },
+    {
+      "alt": "Video by SALÃO DE BELEZA | MY443 BEAUTY | MANAUS on September 23, 2025.",
+      "largura": 360,
+      "altura": 640,
+      "autor": "SALÃO DE BELEZA | MY443 BEAUTY | MANAUS",
+      "proprio": true,
+      "arquivo": "post-02.jpg"
+    },
+    {
+      "alt": "Video by SALÃO DE BELEZA | MY443 BEAUTY | MANAUS on December 11, 2026. Pode ser uma imagem de iluminação, árvore de Natal, enfeite, escritório e texto.",
+      "largura": 361,
+      "altura": 640,
+      "autor": "SALÃO DE BELEZA | MY443 BEAUTY | MANAUS",
+      "proprio": true,
+      "arquivo": "post-03.jpg"
+    },
+    {
+      "alt": "Video by SALÃO DE BELEZA | MY443 BEAUTY | MANAUS on October 13, 2026. Pode ser uma imagem de pente.",
+      "largura": 360,
+      "altura": 640,
+      "autor": "SALÃO DE BELEZA | MY443 BEAUTY | MANAUS",
+      "proprio": true,
+      "arquivo": "post-04.jpg"
+    },
+    {
+      "alt": "Video by SALÃO DE BELEZA | MY443 BEAUTY | MANAUS on October 09, 2026. Pode ser uma imagem de uma ou mais pessoas, tranças, cabelo loiro e cabelos longos.",
+      "largura": 361,
+      "altura": 640,
+      "autor": "SALÃO DE BELEZA | MY443 BEAUTY | MANAUS",
+      "proprio": true,
+      "arquivo": "post-05.jpg"
+    },
+    {
+      "alt": "Photo by SALÃO DE BELEZA | MY443 BEAUTY | MANAUS on August 19, 2026.",
+      "largura": 512,
+      "altura": 640,
+      "autor": "SALÃO DE BELEZA | MY443 BEAUTY | MANAUS",
+      "proprio": true,
+      "arquivo": "post-06.jpg"
+    },
+    {
+      "alt": "Video by SALÃO DE BELEZA | MY443 BEAUTY | MANAUS on August 13, 2026.",
+      "largura": 360,
+      "altura": 640,
+      "autor": "SALÃO DE BELEZA | MY443 BEAUTY | MANAUS",
+      "proprio": true,
+      "arquivo": "post-07.jpg"
+    }
+  ],
+  "destaques": [
+    {
+      "titulo": "Podologia",
+      "url": "https://www.instagram.com/stories/highlights/17987716463170186/?hl=pt-br",
+      "arquivo": "destaque-01.jpg",
+      "alt": "Foto do story no destaque de my443beauty",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Unhas",
+      "url": "https://www.instagram.com/stories/highlights/17955496763629085/?hl=pt-br",
+      "arquivo": "destaque-02.jpg",
+      "alt": "Foto do story no destaque de my443beauty",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Cabelos",
+      "url": "https://www.instagram.com/stories/highlights/17939032114835416/?hl=pt-br",
+      "arquivo": "destaque-03.jpg",
+      "alt": "Foto do story no destaque de my443beauty",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Estética",
+      "url": "https://www.instagram.com/stories/highlights/17856356291978800/?hl=pt-br",
+      "arquivo": "destaque-04.jpg",
+      "alt": "Foto do story no destaque de my443beauty",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Makes",
+      "url": "https://www.instagram.com/stories/highlights/18056244556425704/?hl=pt-br",
+      "arquivo": "destaque-05.jpg",
+      "alt": "Foto do story no destaque de my443beauty",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Penteados",
+      "url": "https://www.instagram.com/stories/highlights/17945980895526280/?hl=pt-br",
+      "arquivo": "destaque-06.jpg",
+      "alt": "Foto do story no destaque de my443beauty",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Noiva",
+      "url": "https://www.instagram.com/stories/highlights/17924211173644283/?hl=pt-br",
+      "arquivo": "destaque-07.jpg",
+      "alt": "Foto do story no destaque de my443beauty",
+      "largura": 150,
+      "altura": 150
+    },
+    {
+      "titulo": "Localização",
+      "url": "https://www.instagram.com/stories/highlights/17902327232392053/?hl=pt-br",
+      "arquivo": "destaque-08.jpg",
+      "alt": "Foto do story no destaque de my443beauty",
+      "largura": 150,
+      "altura": 150
+    }
+  ],
+  "paletaLogo": [
+    {
+      "hex": "#f8f2e4",
+      "area": 0.934,
+      "oklch": [
+        0.962,
+        0.0196,
+        87.5
+      ],
+      "css": "oklch(0.9620 0.0196 87.5)"
+    },
+    {
+      "hex": "#a2815e",
+      "area": 0.0367,
+      "oklch": [
+        0.626,
+        0.0637,
+        67.9
+      ],
+      "css": "oklch(0.6260 0.0637 67.9)"
+    },
+    {
+      "hex": "#e4d5bf",
+      "area": 0.0292,
+      "oklch": [
+        0.8793,
+        0.0339,
+        77.6
+      ],
+      "css": "oklch(0.8793 0.0339 77.6)"
+    }
+  ],
+  "paletaPosts": [
+    [
+      {
+        "hex": "#060303",
+        "area": 0.3624,
+        "oklch": [
+          0.1045,
+          0.0096,
+          18.8
+        ],
+        "css": "oklch(0.1045 0.0096 18.8)"
+      },
+      {
+        "hex": "#3d170a",
+        "area": 0.4022,
+        "oklch": [
+          0.26,
+          0.0639,
+          39.0
+        ],
+        "css": "oklch(0.2600 0.0639 39.0)"
+      },
+      {
+        "hex": "#61311a",
+        "area": 0.1014,
+        "oklch": [
+          0.3711,
+          0.0777,
+          45.0
+        ],
+        "css": "oklch(0.3711 0.0777 45.0)"
+      },
+      {
+        "hex": "#7b4928",
+        "area": 0.0808,
+        "oklch": [
+          0.457,
+          0.0829,
+          52.6
+        ],
+        "css": "oklch(0.4570 0.0829 52.6)"
+      },
+      {
+        "hex": "#9c683e",
+        "area": 0.0532,
+        "oklch": [
+          0.5635,
+          0.0882,
+          58.6
+        ],
+        "css": "oklch(0.5635 0.0882 58.6)"
+      }
+    ],
+    [
+      {
+        "hex": "#d1b197",
+        "area": 0.3565,
+        "oklch": [
+          0.7817,
+          0.0516,
+          61.0
+        ],
+        "css": "oklch(0.7817 0.0516 61.0)"
+      },
+      {
+        "hex": "#0e1118",
+        "area": 0.2808,
+        "oklch": [
+          0.1778,
+          0.0153,
+          266.7
+        ],
+        "css": "oklch(0.1778 0.0153 266.7)"
+      },
+      {
+        "hex": "#303033",
+        "area": 0.0846,
+        "oklch": [
+          0.3103,
+          0.0053,
+          286.1
+        ],
+        "css": "oklch(0.3103 0.0053 286.1)"
+      },
+      {
+        "hex": "#b29c86",
+        "area": 0.0799,
+        "oklch": [
+          0.7062,
+          0.0405,
+          67.1
+        ],
+        "css": "oklch(0.7062 0.0405 67.1)"
+      },
+      {
+        "hex": "#a27859",
+        "area": 0.0735,
+        "oklch": [
+          0.6068,
+          0.0688,
+          57.4
+        ],
+        "css": "oklch(0.6068 0.0688 57.4)"
+      },
+      {
+        "hex": "#675f58",
+        "area": 0.0696,
+        "oklch": [
+          0.4908,
+          0.0151,
+          63.7
+        ],
+        "css": "oklch(0.4908 0.0151 63.7)"
+      },
+      {
+        "hex": "#e9e2d7",
+        "area": 0.0551,
+        "oklch": [
+          0.9153,
+          0.0166,
+          79.3
+        ],
+        "css": "oklch(0.9153 0.0166 79.3)"
+      }
+    ],
+    [
+      {
+        "hex": "#22292c",
+        "area": 0.2946,
+        "oklch": [
+          0.2754,
+          0.0114,
+          225.5
+        ],
+        "css": "oklch(0.2754 0.0114 225.5)"
+      },
+      {
+        "hex": "#544141",
+        "area": 0.1098,
+        "oklch": [
+          0.3956,
+          0.0265,
+          18.3
+        ],
+        "css": "oklch(0.3956 0.0265 18.3)"
+      },
+      {
+        "hex": "#0d1219",
+        "area": 0.1011,
+        "oklch": [
+          0.1804,
+          0.0165,
+          256.8
+        ],
+        "css": "oklch(0.1804 0.0165 256.8)"
+      },
+      {
+        "hex": "#6c6e6f",
+        "area": 0.0958,
+        "oklch": [
+          0.5368,
+          0.0029,
+          228.8
+        ],
+        "css": "oklch(0.5368 0.0029 228.8)"
+      },
+      {
+        "hex": "#c8a686",
+        "area": 0.0802,
+        "oklch": [
+          0.7475,
+          0.0594,
+          65.0
+        ],
+        "css": "oklch(0.7475 0.0594 65.0)"
+      },
+      {
+        "hex": "#a5978d",
+        "area": 0.1406,
+        "oklch": [
+          0.6857,
+          0.022,
+          57.9
+        ],
+        "css": "oklch(0.6857 0.0220 57.9)"
+      },
+      {
+        "hex": "#dcd7ce",
+        "area": 0.0709,
+        "oklch": [
+          0.8806,
+          0.0134,
+          82.4
+        ],
+        "css": "oklch(0.8806 0.0134 82.4)"
+      },
+      {
+        "hex": "#9b7a65",
+        "area": 0.0618,
+        "oklch": [
+          0.6058,
+          0.0515,
+          54.0
+        ],
+        "css": "oklch(0.6058 0.0515 54.0)"
+      }
+    ]
+  ],
+  "paletaCombinada": [
+    {
+      "hex": "#f7f1e3",
+      "area": 0.2473,
+      "oklch": [
+        0.959,
+        0.0196,
+        87.5
+      ],
+      "css": "oklch(0.9590 0.0196 87.5)"
+    },
+    {
+      "hex": "#0a0a0e",
+      "area": 0.1861,
+      "oklch": [
+        0.1468,
+        0.0086,
+        285.3
+      ],
+      "css": "oklch(0.1468 0.0086 285.3)"
+    },
+    {
+      "hex": "#cfaf94",
+      "area": 0.1092,
+      "oklch": [
+        0.7752,
+        0.0526,
+        62.1
+      ],
+      "css": "oklch(0.7752 0.0526 62.1)"
+    },
+    {
+      "hex": "#3d170a",
+      "area": 0.1006,
+      "oklch": [
+        0.26,
+        0.0639,
+        39.0
+      ],
+      "css": "oklch(0.2600 0.0639 39.0)"
+    },
+    {
+      "hex": "#252b2e",
+      "area": 0.0948,
+      "oklch": [
+        0.2844,
+        0.0101,
+        229.3
+      ],
+      "css": "oklch(0.2844 0.0101 229.3)"
+    },
+    {
+      "hex": "#aa998a",
+      "area": 0.0551,
+      "oklch": [
+        0.6936,
+        0.0294,
+        63.8
+      ],
+      "css": "oklch(0.6936 0.0294 63.8)"
+    },
+    {
+      "hex": "#a07b5e",
+      "area": 0.043,
+      "oklch": [
+        0.6116,
+        0.062,
+        59.4
+      ],
+      "css": "oklch(0.6116 0.0620 59.4)"
+    },
+    {
+      "hex": "#6a6865",
+      "area": 0.0413,
+      "oklch": [
+        0.5181,
+        0.0053,
+        78.3
+      ],
+      "css": "oklch(0.5181 0.0053 78.3)"
+    },
+    {
+      "hex": "#544141",
+      "area": 0.0274,
+      "oklch": [
+        0.3956,
+        0.0265,
+        18.3
+      ],
+      "css": "oklch(0.3956 0.0265 18.3)"
+    },
+    {
+      "hex": "#61311a",
+      "area": 0.0254,
+      "oklch": [
+        0.3711,
+        0.0777,
+        45.0
+      ],
+      "css": "oklch(0.3711 0.0777 45.0)"
+    },
+    {
+      "hex": "#ded6ca",
+      "area": 0.025,
+      "oklch": [
+        0.8792,
+        0.0185,
+        78.2
+      ],
+      "css": "oklch(0.8792 0.0185 78.2)"
+    },
+    {
+      "hex": "#7b4928",
+      "area": 0.0202,
+      "oklch": [
+        0.457,
+        0.0829,
+        52.6
+      ],
+      "css": "oklch(0.4570 0.0829 52.6)"
+    },
+    {
+      "hex": "#9c683e",
+      "area": 0.0133,
+      "oklch": [
+        0.5635,
+        0.0882,
+        58.6
+      ],
+      "css": "oklch(0.5635 0.0882 58.6)"
+    }
+  ],
+  "tokens": {
+    "--marca-primaria": {
+      "css": "oklch(0.2600 0.0639 39.0)",
+      "hex": "#3d170a",
+      "origem": "cor dominante cromática"
+    },
+    "--marca-profunda": {
+      "css": "oklch(0.1468 0.0086 285.3)",
+      "hex": "#0a0a0e",
+      "origem": "cor escura medida ou derivada"
+    },
+    "--marca-fundo": {
+      "css": "oklch(0.9590 0.0196 87.5)",
+      "hex": "#f7f1e3",
+      "origem": "cor clara dominante"
+    },
+    "--marca-acento": {
+      "css": "oklch(0.6116 0.0620 59.4)",
+      "hex": "#a07b5e",
+      "origem": "segundo tom cromático"
+    },
+    "--marca-acento-suave": {
+      "css": "oklch(0.9590 0.0196 87.5)",
+      "hex": "#f7f1e3",
+      "origem": "tom claro cromático"
+    },
+    "--marca-texto": {
+      "css": "oklch(0.2700 0.0300 39.0)",
+      "hex": "",
+      "origem": "neutro derivado do matiz da marca"
+    },
+    "--marca-borda": {
+      "css": "oklch(0.8700 0.0246 87.5)",
+      "hex": "",
+      "origem": "neutro derivado do matiz do fundo"
+    },
+    "--marca-whatsapp": {
+      "css": "oklch(0.5192 0.113 160.3)",
+      "hex": "",
+      "origem": "verde de conversão (constante, não vem da marca)"
+    }
+  },
+  "avisos": [
+    "Contraste --marca-acento sobre fundo = 3.40:1 (< 4,5:1); use apenas em decoração ou escureça o tom antes de aplicar em texto."
+  ],
+  "nota": "Dados públicos para revisão humana. Não inventar preços, depoimentos nem serviços."
+}

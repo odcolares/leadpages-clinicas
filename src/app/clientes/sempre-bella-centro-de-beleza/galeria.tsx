@@ -11,14 +11,13 @@ export function Galeria() {
           <div>
             <span className={styles.eyebrow}>
               <IconeInstagram tamanho={16} />
-              Trabalhos reais · {cliente.instagramHandle}
+              Publicações do Instagram · {cliente.instagramHandle}
             </span>
             <h2 className={styles.tituloSecao} id="galeria-titulo">
-              Um olhar sobre o salão
+              Publicações no Instagram
             </h2>
             <p className={styles.leading}>
-              Publicações do perfil oficial da Sempre Bella. Toque em qualquer imagem para abrir o
-              Instagram e ver mais.
+              Fotos e vídeos publicados no perfil oficial {cliente.instagramHandle}. Toque para abrir a publicação original no Instagram.
             </p>
           </div>
           <div className={styles.selos}>
@@ -44,7 +43,7 @@ export function Galeria() {
               <a
                 className={styles.galeriaItem}
                 key={foto.src}
-                href={cliente.instagramUrl}
+                href={foto.url ?? cliente.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`${foto.alt} — abrir no Instagram`}
