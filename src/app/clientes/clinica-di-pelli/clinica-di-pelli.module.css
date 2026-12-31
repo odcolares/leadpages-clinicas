@@ -501,10 +501,10 @@
 .galeriaItem {
   position: relative;
   display: block;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 4 / 5;
   border-radius: var(--marca-raio);
   overflow: hidden;
-  background: var(--marca-profunda);
+  background: oklch(0.96 0.01 84.6);
   transition: transform 280ms var(--marca-easing), box-shadow 280ms var(--marca-easing);
 }
 
@@ -513,7 +513,7 @@
 .galeriaFoto {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
 }
 
